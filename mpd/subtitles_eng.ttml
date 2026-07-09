@@ -1,0 +1,1437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt ttp:contentProfiles="http://www.w3.org/ns/ttml/profile/imsc1.1/text" xmlns="http://www.w3.org/ns/ttml" xmlns:nttm="http://www.netflix.com/ns/ttml#metadata" xmlns:tt="http://www.w3.org/ns/ttml" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:xml="http://www.w3.org/XML/1998/namespace" ttp:tickRate="10000000" ttp:timeBase="media" xml:lang="en">
+<head>
+<metadata nttm:isSmpte608="true" nttm:schemaVersion="0" nttm:textType="SUBS" nttm:uuid="86a70f8d-218d-4950-9040-52822f84b2d0"/>
+<styling>
+<initial tts:backgroundColor="transparent" tts:color="white" tts:displayAlign="after" tts:extent="80.000% 80.000%" tts:opacity="1.000" tts:origin="10.000% 10.000%" tts:showBackground="whenActive" tts:textAlign="center" tts:textOutline="black 0.300rh" tts:writingMode="lrtb"/>
+<style xml:id="style0" tts:fontStyle="normal" tts:fontWeight="normal"/>
+<style xml:id="style1" tts:fontStyle="italic" tts:fontWeight="normal"/>
+</styling>
+<layout>
+<region xml:id="region0" tts:displayAlign="after" tts:extent="80.000% 40.000%" tts:origin="10.000% 50.000%"/>
+<region xml:id="region1" tts:displayAlign="before" tts:extent="80.000% 40.000%" tts:origin="10.000% 10.000%"/>
+</layout>
+</head>
+<body>
+<div>
+<p xml:id="subtitle1" begin="417500000t" end="450000000t" region="region0" style="style0"><span style="style1">This stop is Kolumpo Station.</span></p>
+<p xml:id="subtitle2" begin="450833333t" end="467916666t" region="region0" style="style0"><span style="style1">Kolumpo Station.</span></p>
+<p xml:id="subtitle3" begin="468750000t" end="490416666t" region="region0" style="style0"><span style="style1">Next stop, Bintang Hill.</span></p>
+<p xml:id="subtitle4" begin="491250000t" end="511250000t" region="region0" style="style0"><span style="style1">Bintang Hill Station.</span></p>
+<p xml:id="subtitle5" begin="512083333t" end="545416666t" region="region0" style="style0"><span style="style1">For your safety</span><br/><span style="style1">and the safety of other passengers,</span></p>
+<p xml:id="subtitle6" begin="546250000t" end="574166666t" region="region0" style="style0"><span style="style1">please stand behind the yellow line</span><br/><span style="style1">and mind your step.</span></p>
+<p xml:id="subtitle7" begin="575000000t" end="583333333t" region="region0" style="style0"><span style="style1">Thank you.</span></p>
+<p xml:id="subtitle8" begin="711666666t" end="728750000t" region="region0" style="style0">The target's headed for Exit A.</p>
+<p xml:id="subtitle9" begin="729583333t" end="750416666t" region="region0" style="style0">Copy, Zila.</p>
+<p xml:id="subtitle10" begin="942083333t" end="955833333t" region="region0" style="style0">So, how was your vacation?</p>
+<p xml:id="subtitle11" begin="973333333t" end="982500000t" region="region0" style="style0">Just fine, Boss.</p>
+<p xml:id="subtitle12" begin="1306666666t" end="1319583333t" region="region0" style="style0">Cover's blown!</p>
+<p xml:id="subtitle13" begin="1327916666t" end="1345416666t" region="region0" style="style0">-Let's move, Zila!<br/>-Huh?</p>
+<p xml:id="subtitle14" begin="1346250000t" end="1365416666t" region="region0" style="style0">Huh? Zila?</p>
+<p xml:id="subtitle15" begin="1444583333t" end="1456250000t" region="region0" style="style0">Hey! Are you crazy?</p>
+<p xml:id="subtitle16" begin="1581666666t" end="1596250000t" region="region0" style="style0">YonB, where'd that kid go?</p>
+<p xml:id="subtitle17" begin="1597083333t" end="1610833333t" region="region0" style="style0"><span style="style1">Hang on, Chief!</span></p>
+<p xml:id="subtitle18" begin="1630416666t" end="1647083333t" region="region0" style="style0">I don't see him, Boss.</p>
+<p xml:id="subtitle19" begin="1672916666t" end="1688333333t" region="region0" style="style0">Huh? You can't see?</p>
+<p xml:id="subtitle20" begin="1689166666t" end="1710000000t" region="region0" style="style0">You'd better figure out a way to find him!</p>
+<p xml:id="subtitle21" begin="1710833333t" end="1721666666t" region="region0" style="style0">Well, uh…</p>
+<p xml:id="subtitle22" begin="1722500000t" end="1755000000t" region="region0" style="style0">He's gonna need a lot of power<br/>to activate the Simulation Dome.</p>
+<p xml:id="subtitle23" begin="1781250000t" end="1803333333t" region="region0" style="style0">YonB, find us the nearest power station.</p>
+<p xml:id="subtitle24" begin="1804166666t" end="1813750000t" region="region0" style="style0">On it.</p>
+<p xml:id="subtitle25" begin="1837916666t" end="1847500000t" region="region0" style="style0"><span style="style1">Sent! Did you get it?</span></p>
+<p xml:id="subtitle26" begin="1848333333t" end="1872083333t" region="region0" style="style0">Yeah, got it! We'll rendezvous there.</p>
+<p xml:id="subtitle27" begin="1900416666t" end="1909583333t" region="region0" style="style0">We've got to hurry!</p>
+<p xml:id="subtitle28" begin="1910416666t" end="1947500000t" region="region0" style="style0">There are Simulation Domes popping up<br/>all around the world as we speak!</p>
+<p xml:id="subtitle29" begin="1948333333t" end="1984583333t" region="region1" style="style0"><span style="style1">Scientists are stunned by the sudden</span><br/><span style="style1">appearance of reality-altering domes</span></p>
+<p xml:id="subtitle30" begin="1985416666t" end="2007083333t" region="region1" style="style0"><span style="style1">in major cities across the world.</span></p>
+<p xml:id="subtitle31" begin="2007916666t" end="2032083333t" region="region0" style="style0"><span style="style1">There have even been reports</span><br/><span style="style1">of people within the domes</span></p>
+<p xml:id="subtitle32" begin="2032916666t" end="2059166666t" region="region0" style="style0"><span style="style1">morphing into large monsters.</span></p>
+<p xml:id="subtitle33" begin="2060000000t" end="2086250000t" region="region0" style="style0"><span style="style1">Zola! Head to the nearest power station.</span></p>
+<p xml:id="subtitle34" begin="2087083333t" end="2096666666t" region="region0" style="style0"><span style="style1">Target's on his way there!</span></p>
+<p xml:id="subtitle35" begin="2097500000t" end="2122500000t" region="region0" style="style0">Roger, Chief. Requesting permission<br/>to put on my new mask.</p>
+<p xml:id="subtitle36" begin="2130416666t" end="2146666666t" region="region0" style="style0">Whatever! Just put it on already!</p>
+<p xml:id="subtitle37" begin="2333333333t" end="2362500000t" region="region0" style="style0"><span style="style1">Olien, are you ready to begin?</span></p>
+<p xml:id="subtitle38" begin="2363333333t" end="2376250000t" region="region0" style="style0">Just about, Boss.</p>
+<p xml:id="subtitle39" begin="2451666666t" end="2475416666t" region="region0" style="style0">Rise and shine!</p>
+<p xml:id="subtitle40" begin="2485416666t" end="2498750000t" region="region0" style="style0">Good morning.</p>
+<p xml:id="subtitle41" begin="2509166666t" end="2544166666t" region="region0" style="style0">Cimubot, I want you to create a simulation<br/>of this entire city.</p>
+<p xml:id="subtitle42" begin="2545000000t" end="2559166666t" region="region0" style="style0">Easy peasy!</p>
+<p xml:id="subtitle43" begin="2560000000t" end="2584583333t" region="region0" style="style0">-Channel that power to Cimu.<br/>-Good.</p>
+<p xml:id="subtitle44" begin="2585416666t" end="2612083333t" region="region0" style="style0">These people are the bad guys, right?</p>
+<p xml:id="subtitle45" begin="2612916666t" end="2640833333t" region="region0" style="style0">Yeah! Really, really bad.</p>
+<p xml:id="subtitle46" begin="2719166666t" end="2740416666t" region="region0" style="style0">Target sighted. He's near the west gate.</p>
+<p xml:id="subtitle47" begin="2741250000t" end="2750416666t" region="region0" style="style0">-Roger!<br/>-Roger!</p>
+<p xml:id="subtitle48" begin="2751250000t" end="2777083333t" region="region0" style="style0"><span style="style1">YonB, what's the holdup? Hurry!</span></p>
+<p xml:id="subtitle49" begin="2777916666t" end="2792083333t" region="region0" style="style0">Okay. On the way!</p>
+<p xml:id="subtitle50" begin="2832083333t" end="2847500000t" region="region0" style="style0">Listen here, kid.</p>
+<p xml:id="subtitle51" begin="2848333333t" end="2864166666t" region="region0" style="style0">You're in my territory now,</p>
+<p xml:id="subtitle52" begin="2865000000t" end="2880000000t" region="region0" style="style0">so you've gotta pay the toll.</p>
+<p xml:id="subtitle53" begin="2880833333t" end="2895416666t" region="region0" style="style0">Let's beat him up, Boss.</p>
+<p xml:id="subtitle54" begin="2896250000t" end="2926666666t" region="region0" style="style0">Sir, hold on. I gotta handle some bullies.</p>
+<p xml:id="subtitle55" begin="2927500000t" end="2960833333t" region="region0" style="style0"><span style="style1">Permission denied!</span><br/><span style="style1">We need to stay focused on our mission!</span></p>
+<p xml:id="subtitle56" begin="2988750000t" end="3016666666t" region="region0" style="style0">Now give me all your money<br/>or else I'm gonna…</p>
+<p xml:id="subtitle57" begin="3074583333t" end="3101250000t" region="region0" style="style0">Hey! Can't you see<br/>I'm trying to mug this kid?</p>
+<p xml:id="subtitle58" begin="3102083333t" end="3112500000t" region="region0" style="style0">Yeah, I know.</p>
+<p xml:id="subtitle59" begin="3130833333t" end="3147083333t" region="region0" style="style0">Here! Pow!</p>
+<p xml:id="subtitle60" begin="3537500000t" end="3560000000t" region="region0" style="style0">Hey, you okay down there, kid?</p>
+<p xml:id="subtitle61" begin="3575000000t" end="3587083333t" region="region0" style="style0">Thanks a lot, mister.</p>
+<p xml:id="subtitle62" begin="3587916666t" end="3606250000t" region="region0" style="style0">It's not safe<br/>to be walking out here alone.</p>
+<p xml:id="subtitle63" begin="3607083333t" end="3624583333t" region="region0" style="style0">-Run on home now.<br/>-Okay.</p>
+<p xml:id="subtitle64" begin="3676250000t" end="3691250000t" region="region0" style="style0">Hey! Where have you been?</p>
+<p xml:id="subtitle65" begin="3692083333t" end="3710416666t" region="region0" style="style0">Don't tell me you were out there.<br/>I told you--</p>
+<p xml:id="subtitle66" begin="3711250000t" end="3737916666t" region="region0" style="style0">Sorry, Boss.<br/>I couldn't let that kid get mugged!</p>
+<p xml:id="subtitle67" begin="3738750000t" end="3762500000t" region="region0" style="style0">Some random kid? What's with you?</p>
+<p xml:id="subtitle68" begin="3763333333t" end="3786666666t" region="region0" style="style0">We've got an evil alien invasion<br/>on our hands!</p>
+<p xml:id="subtitle69" begin="3787500000t" end="3797916666t" region="region0" style="style0">You know, Boss?</p>
+<p xml:id="subtitle70" begin="3798750000t" end="3824166666t" region="region0" style="style0">Sometimes humans can be<br/>just as bad as aliens.</p>
+<p xml:id="subtitle71" begin="3825000000t" end="3845000000t" region="region0" style="style0">So naive!</p>
+<p xml:id="subtitle72" begin="3845833333t" end="3857083333t" region="region0" style="style0">Where's the alien now?</p>
+<p xml:id="subtitle73" begin="3857916666t" end="3878750000t" region="region0" style="style0">Come on. Hurry up, Olien!</p>
+<p xml:id="subtitle74" begin="3879583333t" end="3902916666t" region="region0" style="style0">Oh no! They're already here!</p>
+<p xml:id="subtitle75" begin="3919583333t" end="3945000000t" region="region0" style="style0">YonB, prepare the Simultrap now!</p>
+<p xml:id="subtitle76" begin="3956250000t" end="3964583333t" region="region0" style="style0">On it, Boss!</p>
+<p xml:id="subtitle77" begin="3983750000t" end="4024166666t" region="region0" style="style0">MINIBUS</p>
+<p xml:id="subtitle78" begin="4065416666t" end="4100416666t" region="region0" style="style0">Everything is ready for you to capture<br/>and contain the Simulation Dome.</p>
+<p xml:id="subtitle79" begin="4136666666t" end="4152916666t" region="region0" style="style0">We have to get that Power Sphera!</p>
+<p xml:id="subtitle80" begin="4153750000t" end="4172083333t" region="region0" style="style0">If we fail our mission today,</p>
+<p xml:id="subtitle81" begin="4172916666t" end="4192500000t" region="region0" style="style0">it's going to be on your head!</p>
+<p xml:id="subtitle82" begin="4193333333t" end="4207500000t" region="region0" style="style0">Okay, Boss!</p>
+<p xml:id="subtitle83" begin="4238750000t" end="4248333333t" region="region0" style="style0">Zila!</p>
+<p xml:id="subtitle84" begin="4281666666t" end="4305416666t" region="region0" style="style0">Hey, how come<br/>Zila's holding hands with Zola?</p>
+<p xml:id="subtitle85" begin="4306250000t" end="4316666666t" region="region0" style="style0">What's wrong with that?</p>
+<p xml:id="subtitle86" begin="4317500000t" end="4334583333t" region="region0" style="style0"><span style="style1">They just got married, Boss.</span></p>
+<p xml:id="subtitle87" begin="4335416666t" end="4351250000t" region="region0" style="style0">Huh? Wait, what?</p>
+<p xml:id="subtitle88" begin="4373333333t" end="4410000000t" region="region0" style="style0">So I guess that's why she was on leave.</p>
+<p xml:id="subtitle89" begin="4410833333t" end="4434583333t" region="region0" style="style0">Oops, I guess the secret's out.</p>
+<p xml:id="subtitle90" begin="4440833333t" end="4455833333t" region="region0" style="style0">How could she choose Zola?</p>
+<p xml:id="subtitle91" begin="4456666666t" end="4500000000t" region="region0" style="style0">I'm the tall, dark,<br/>and handsome one, Zila!</p>
+<p xml:id="subtitle92" begin="4500833333t" end="4521666666t" region="region0" style="style0">Hey! Stop right there!</p>
+<p xml:id="subtitle93" begin="4770000000t" end="4783750000t" region="region0" style="style0">Not bad.</p>
+<p xml:id="subtitle94" begin="4784583333t" end="4798750000t" region="region0" style="style0">But not good enough.</p>
+<p xml:id="subtitle95" begin="4799583333t" end="4811666666t" region="region0" style="style0">You're too late!</p>
+<p xml:id="subtitle96" begin="4851250000t" end="4877083333t" region="region0" style="style0">I'm sorry, but you're already too late.</p>
+<p xml:id="subtitle97" begin="4877916666t" end="4924166666t" region="region0" style="style0">I'm Cimubot, a Simulating Power Sphera!</p>
+<p xml:id="subtitle98" begin="4943750000t" end="4993333333t" region="region0" style="style0">Activating Simulation Power!</p>
+<p xml:id="subtitle99" begin="5240416666t" end="5274166666t" region="region0" style="style0"><span style="style1">THE ADVENTURES OF PAPA PIPI,</span><br/><span style="style1">THE CROCODILE IS OUTSMARTED</span></p>
+<p xml:id="subtitle100" begin="5330833333t" end="5347916666t" region="region0" style="style0">Potential customers.</p>
+<p xml:id="subtitle101" begin="5369166666t" end="5388333333t" region="region0" style="style0">Hello there. Sorry to bother you.</p>
+<p xml:id="subtitle102" begin="5389166666t" end="5410416666t" region="region0" style="style0">I've come to tell you<br/>about the greatest book,</p>
+<p xml:id="subtitle103" begin="5411250000t" end="5436666666t" region="region0" style="style0"><span style="style1">The Adventures of Papa Pipi!</span></p>
+<p xml:id="subtitle104" begin="5443750000t" end="5457916666t" region="region0" style="style0">Book? No, thanks.</p>
+<p xml:id="subtitle105" begin="5458750000t" end="5475833333t" region="region0" style="style0">Hey, wait a second there.</p>
+<p xml:id="subtitle106" begin="5476666666t" end="5490000000t" region="region0" style="style0">This is great stuff.</p>
+<p xml:id="subtitle107" begin="5490833333t" end="5513333333t" region="region0" style="style0">My family and I wrote<br/>and published it ourselves.</p>
+<p xml:id="subtitle108" begin="5514166666t" end="5530833333t" region="region0" style="style0">Check it out.</p>
+<p xml:id="subtitle109" begin="5531666666t" end="5559583333t" region="region0" style="style0">We came here to just eat and scroll,</p>
+<p xml:id="subtitle110" begin="5560416666t" end="5573333333t" region="region0" style="style0">not eat and read.</p>
+<p xml:id="subtitle111" begin="5574166666t" end="5585000000t" region="region0" style="style0">That's right.</p>
+<p xml:id="subtitle112" begin="5585833333t" end="5622500000t" region="region0" style="style0">Hey, stop this.<br/>Do you think this is a library?</p>
+<p xml:id="subtitle113" begin="5623333333t" end="5644166666t" region="region0" style="style0">I get it. Sorry to disturb you.</p>
+<p xml:id="subtitle114" begin="5645000000t" end="5680833333t" region="region0" style="style0">But if you two have a change of heart,<br/>you can always look us up online, okay?</p>
+<p xml:id="subtitle115" begin="5795000000t" end="5816250000t" region="region0" style="style0">Okay, this one's ready to go.</p>
+<p xml:id="subtitle116" begin="5817083333t" end="5834583333t" region="region0" style="style0">Oh well, it took long enough.</p>
+<p xml:id="subtitle117" begin="5835416666t" end="5855833333t" region="region0" style="style0">I actually fell asleep.</p>
+<p xml:id="subtitle118" begin="5856666666t" end="5881666666t" region="region0" style="style0">My wife takes less time<br/>getting ready to leave.</p>
+<p xml:id="subtitle119" begin="5882500000t" end="5906250000t" region="region0" style="style0">Hey now, quit complaining.</p>
+<p xml:id="subtitle120" begin="5907083333t" end="5922083333t" region="region0" style="style0">You've got to take a nap, right?</p>
+<p xml:id="subtitle121" begin="5928333333t" end="5956250000t" region="region0" style="style0">Oh no. This is bad.<br/>The customer's gonna kill me!</p>
+<p xml:id="subtitle122" begin="5957083333t" end="5977500000t" region="region0" style="style0">That's not good. I'm sorry, sir.</p>
+<p xml:id="subtitle123" begin="5978333333t" end="5997916666t" region="region0" style="style0">The chef is new. He can barely cook.</p>
+<p xml:id="subtitle124" begin="5998750000t" end="6014583333t" region="region0" style="style0">Huh? Who's the new chef?</p>
+<p xml:id="subtitle125" begin="6023750000t" end="6039583333t" region="region0" style="style0">It's actually me.</p>
+<p xml:id="subtitle126" begin="6054583333t" end="6083333333t" region="region0" style="style0">Hey, check it out.<br/>Selling books while delivering food?</p>
+<p xml:id="subtitle127" begin="6084166666t" end="6098333333t" region="region0" style="style0">He must be really broke.</p>
+<p xml:id="subtitle128" begin="6099166666t" end="6130833333t" region="region0" style="style0">Hey, bro. You wanna sell us that belt too?</p>
+<p xml:id="subtitle129" begin="6153750000t" end="6168750000t" region="region0" style="style0">-Don't worry about it.<br/>-How pathetic, right?</p>
+<p xml:id="subtitle130" begin="6169583333t" end="6185000000t" region="region0" style="style0">Just ignore those guys.</p>
+<p xml:id="subtitle131" begin="6185833333t" end="6212500000t" region="region0" style="style0">Okay then. I'm heading out now.</p>
+<p xml:id="subtitle132" begin="6213333333t" end="6242500000t" region="region0" style="style0">-Bye.<br/>-Bye! Drive safe, okay?</p>
+<p xml:id="subtitle133" begin="6279166666t" end="6302083333t" region="region0" style="style0">Hey! You know how long I've been waiting?</p>
+<p xml:id="subtitle134" begin="6302916666t" end="6326666666t" region="region0" style="style0">I'm sorry, sir. It wasn't my fault.</p>
+<p xml:id="subtitle135" begin="6327500000t" end="6354583333t" region="region0" style="style0">The chef was new<br/>and he was just really slow.</p>
+<p xml:id="subtitle136" begin="6355416666t" end="6382916666t" region="region0" style="style0">It's too late now!<br/>There's no way I'm accepting that food!</p>
+<p xml:id="subtitle137" begin="6383750000t" end="6415000000t" region="region0" style="style0">Oh no. Please don't cancel it.<br/>It's going to come out of my pocket.</p>
+<p xml:id="subtitle138" begin="6415833333t" end="6435000000t" region="region0" style="style0">Well, that's not my problem.</p>
+<p xml:id="subtitle139" begin="6435833333t" end="6460833333t" region="region0" style="style0">Get lost! You go eat it yourself!</p>
+<p xml:id="subtitle140" begin="6483750000t" end="6511666666t" region="region0" style="style0">Now I've gotta cook without a ladle.</p>
+<p xml:id="subtitle141" begin="6521250000t" end="6556666666t" region="region0" style="style0">That hurts.<br/>That's gonna leave a bump for sure.</p>
+<p xml:id="subtitle142" begin="6632500000t" end="6668333333t" region="region0" style="style0">Great. It wasn't even my fault<br/>that it was late.</p>
+<p xml:id="subtitle143" begin="6787500000t" end="6803333333t" region="region0" style="style0">I'm late again!</p>
+<p xml:id="subtitle144" begin="6804166666t" end="6825833333t" region="region0" style="style0">This is bad! I've got to hurry!</p>
+<p xml:id="subtitle145" begin="6985833333t" end="7001666666t" region="region0" style="style0">SCHOOL BUS</p>
+<p xml:id="subtitle146" begin="7002500000t" end="7036666666t" region="region0" style="style0"><span style="style1">We have a dedicated message</span><br/><span style="style1">going out from Zek!</span></p>
+<p xml:id="subtitle147" begin="7037500000t" end="7066666666t" region="region0" style="style0"><span style="style1">To his dear wife, who's cooking right now,</span><br/><span style="style1">he wants to know,</span></p>
+<p xml:id="subtitle148" begin="7067500000t" end="7085833333t" region="region0" style="style0"><span style="style1">&quot;What's cooking?&quot;</span></p>
+<p xml:id="subtitle149" begin="7099583333t" end="7114583333t" region="region0" style="style0">Oh no!</p>
+<p xml:id="subtitle150" begin="7115416666t" end="7135833333t" region="region0" style="style0">I'm really in trouble this time.</p>
+<p xml:id="subtitle151" begin="7175416666t" end="7200833333t" region="region0" style="style0">Hey! Slow down, man!</p>
+<p xml:id="subtitle152" begin="7239166666t" end="7264583333t" region="region0" style="style0">Yay! The van's here!</p>
+<p xml:id="subtitle153" begin="7277916666t" end="7300000000t" region="region0" style="style0">-Let's go home.<br/>-Finally.</p>
+<p xml:id="subtitle154" begin="7310416666t" end="7323750000t" region="region0" style="style0">WARNI KINDERGARTEN</p>
+<p xml:id="subtitle155" begin="7324583333t" end="7338750000t" region="region0" style="style0">Okay, let's go, kids.</p>
+<p xml:id="subtitle156" begin="7374166666t" end="7400416666t" region="region0" style="style0">Oh no! There she is.</p>
+<p xml:id="subtitle157" begin="7401250000t" end="7424166666t" region="region0" style="style0">She's already pouting.</p>
+<p xml:id="subtitle158" begin="7441666666t" end="7459166666t" region="region0" style="style0">Well, hello!</p>
+<p xml:id="subtitle159" begin="7467500000t" end="7485833333t" region="region0" style="style0">Hello, I guess.</p>
+<p xml:id="subtitle160" begin="7506666666t" end="7530833333t" region="region0" style="style0">Papa! Why were you late?</p>
+<p xml:id="subtitle161" begin="7547083333t" end="7565833333t" region="region0" style="style0">In reality, I'm not late.</p>
+<p xml:id="subtitle162" begin="7566666666t" end="7589166666t" region="region0" style="style0">I'm just not quite on time.</p>
+<p xml:id="subtitle163" begin="7590000000t" end="7603750000t" region="region0" style="style0">That's the same thing.</p>
+<p xml:id="subtitle164" begin="7613750000t" end="7625416666t" region="region0" style="style0">Mr. Papa.</p>
+<p xml:id="subtitle165" begin="7626250000t" end="7653333333t" region="region0" style="style0">In the future,<br/>try not to be late, all right?</p>
+<p xml:id="subtitle166" begin="7665416666t" end="7675833333t" region="region0" style="style0">Okay, teacher!</p>
+<p xml:id="subtitle167" begin="7676666666t" end="7693333333t" region="region0" style="style0">I'm sorry. I was just tied up.</p>
+<p xml:id="subtitle168" begin="7694166666t" end="7708333333t" region="region0" style="style0">I'll get these kids home now, okay?</p>
+<p xml:id="subtitle169" begin="7709166666t" end="7729583333t" region="region0" style="style0">Put on your seat belts, everyone.</p>
+<p xml:id="subtitle170" begin="7730416666t" end="7750000000t" region="region0" style="style0">SCHOOL BUS</p>
+<p xml:id="subtitle171" begin="7750833333t" end="7770000000t" region="region0" style="style0">Bye, everyone.</p>
+<p xml:id="subtitle172" begin="7770833333t" end="7792916666t" region="region0" style="style0">-Thank you, sir. Bye!<br/>-Bye!</p>
+<p xml:id="subtitle173" begin="7840000000t" end="7870833333t" region="region1" style="style0"><span style="style1">Yes! The atmosphere in Bintang Hill</span><br/><span style="style1">is electrifying.</span></p>
+<p xml:id="subtitle174" begin="7871666666t" end="7903750000t" region="region1" style="style0"><span style="style1">Some of this crowd has been lined up</span><br/><span style="style1">down here since last night,</span></p>
+<p xml:id="subtitle175" begin="7904583333t" end="7939166666t" region="region1" style="style0"><span style="style1">all so they can get</span><br/><span style="style1">their brand-new YCore devices for free!</span></p>
+<p xml:id="subtitle176" begin="7952083333t" end="7980833333t" region="region1" style="style0"><span style="style1">Oh no! I have some bad news.</span></p>
+<p xml:id="subtitle177" begin="7981666666t" end="8007083333t" region="region1" style="style0"><span style="style1">All of this excitement</span><br/><span style="style1">is going to turn into tears</span></p>
+<p xml:id="subtitle178" begin="8007916666t" end="8053750000t" region="region1" style="style0"><span style="style1">because YCore is almost completely</span><br/><span style="style1">out of stock of the free headsets!</span></p>
+<p xml:id="subtitle179" begin="8054583333t" end="8075833333t" region="region1" style="style0"><span style="style1">Why, hello. Let's ask these guys.</span></p>
+<p xml:id="subtitle180" begin="8076666666t" end="8095000000t" region="region1" style="style0"><span style="style1">How do you feel about them</span><br/><span style="style1">running out of headsets?</span></p>
+<p xml:id="subtitle181" begin="8095833333t" end="8121666666t" region="region1" style="style0"><span style="style1">-Huh? Run out?</span><br/><span style="style1">-Huh? Run out?</span></p>
+<p xml:id="subtitle182" begin="8122500000t" end="8144583333t" region="region1" style="style0"><span style="style1">I can't believe</span><br/><span style="style1">we waited all night for nothing.</span></p>
+<p xml:id="subtitle183" begin="8145416666t" end="8172916666t" region="region1" style="style0"><span style="style1">Yeah! I got it!</span></p>
+<p xml:id="subtitle184" begin="8173750000t" end="8188750000t" region="region1" style="style0"><span style="style1">A free YCore!</span></p>
+<p xml:id="subtitle185" begin="8189583333t" end="8225000000t" region="region1" style="style0"><span style="style1">You're right. We won't even get</span><br/><span style="style1">to hold one of the boxes.</span></p>
+<p xml:id="subtitle186" begin="8225833333t" end="8241666666t" region="region1" style="style0"><span style="style1">Oh, well. Let's go home, Gopal.</span></p>
+<p xml:id="subtitle187" begin="8242500000t" end="8263333333t" region="region1" style="style0"><span style="style1">Hey, don't be sad, guys.</span></p>
+<p xml:id="subtitle188" begin="8264166666t" end="8302083333t" region="region1" style="style0"><span style="style1">You can still order the device online</span><br/><span style="style1">and for free!</span></p>
+<p xml:id="subtitle189" begin="8302916666t" end="8322083333t" region="region1" style="style0"><span style="style1">-Freedom for free!</span><br/><span style="style1">-Freedom for free!</span></p>
+<p xml:id="subtitle190" begin="8331666666t" end="8361666666t" region="region0" style="style0">As if anything is really free nowadays.</p>
+<p xml:id="subtitle191" begin="8456250000t" end="8476666666t" region="region0" style="style0">-Hi, we're home!<br/>-Mama!</p>
+<p xml:id="subtitle192" begin="8477500000t" end="8496666666t" region="region0" style="style0">Welcome home.</p>
+<p xml:id="subtitle193" begin="8530833333t" end="8542916666t" region="region0" style="style0">Late again, huh?</p>
+<p xml:id="subtitle194" begin="8543750000t" end="8567500000t" region="region0" style="style0">What? No Mr. Late Again here.</p>
+<p xml:id="subtitle195" begin="8568333333t" end="8596250000t" region="region0" style="style0">Pipi, do you see<br/>anyone named Mr. Late Again?</p>
+<p xml:id="subtitle196" begin="8603333333t" end="8618333333t" region="region0" style="style0">Think you're pretty funny, do you?</p>
+<p xml:id="subtitle197" begin="8619166666t" end="8641666666t" region="region0" style="style0">Huh? How much did you spend<br/>on that takeout?</p>
+<p xml:id="subtitle198" begin="8642500000t" end="8663750000t" region="region0" style="style0">No, it's not--</p>
+<p xml:id="subtitle199" begin="8677083333t" end="8709583333t" region="region0" style="style0">Let's see what we've got.<br/>Thank you so much, Papa!</p>
+<p xml:id="subtitle200" begin="8725833333t" end="8739166666t" region="region0" style="style0">Giant squids?</p>
+<p xml:id="subtitle201" begin="8749166666t" end="8767500000t" region="region0" style="style0">King prawns?</p>
+<p xml:id="subtitle202" begin="8768333333t" end="8780833333t" region="region0" style="style0">Double fried eggs?</p>
+<p xml:id="subtitle203" begin="8781666666t" end="8810000000t" region="region0" style="style0">Wow! So fancy.</p>
+<p xml:id="subtitle204" begin="8825833333t" end="8852083333t" region="region0" style="style0">I thought I told you I'm cooking today.</p>
+<p xml:id="subtitle205" begin="8852916666t" end="8874166666t" region="region0" style="style0">We're not supposed to spend.</p>
+<p xml:id="subtitle206" begin="8875000000t" end="8892916666t" region="region0" style="style0">Just a little something nice<br/>for our family.</p>
+<p xml:id="subtitle207" begin="8893750000t" end="8915833333t" region="region0" style="style0">Where's the harm in that?</p>
+<p xml:id="subtitle208" begin="8916666666t" end="8943333333t" region="region0" style="style0">All right. Let's eat.</p>
+<p xml:id="subtitle209" begin="8959166666t" end="8976250000t" region="region0" style="style0">Hey, Mama. How'd it go today?</p>
+<p xml:id="subtitle210" begin="8977083333t" end="8992916666t" region="region0" style="style0">Did we sell any more books?</p>
+<p xml:id="subtitle211" begin="8993750000t" end="9013750000t" region="region0" style="style0"><span style="style1">THE ADVENTURES OF PAPA PIPI</span></p>
+<p xml:id="subtitle212" begin="9022500000t" end="9035416666t" region="region0" style="style0">Not today.</p>
+<p xml:id="subtitle213" begin="9036250000t" end="9055416666t" region="region0" style="style0">It's been a month since we sold any.</p>
+<p xml:id="subtitle214" begin="9078750000t" end="9099583333t" region="region0" style="style0">Papa, how's it going?</p>
+<p xml:id="subtitle215" begin="9100416666t" end="9118333333t" region="region0" style="style0">Are people buying our book?</p>
+<p xml:id="subtitle216" begin="9119166666t" end="9158333333t" region="region0" style="style0">Hey, we're talking about<span style="style1"> The Adventures</span><br/><span style="style1">of Papa Pipi </span>here<span style="style1">, </span>aren't we?</p>
+<p xml:id="subtitle217" begin="9159166666t" end="9180000000t" region="region0" style="style0">You bet it's selling like hotcakes!</p>
+<p xml:id="subtitle218" begin="9189583333t" end="9204166666t" region="region0" style="style0">That means, pretty soon,</p>
+<p xml:id="subtitle219" begin="9205000000t" end="9234583333t" region="region0" style="style0">we'll have enough money<br/>to go on a vacation!</p>
+<p xml:id="subtitle220" begin="9235416666t" end="9248750000t" region="region0" style="style0">Yay!</p>
+<p xml:id="subtitle221" begin="9249583333t" end="9274583333t" region="region0" style="style0">Of course.<br/>Let's go on a vacation this week.</p>
+<p xml:id="subtitle222" begin="9275416666t" end="9306666666t" region="region0" style="style0">And if not this week, we'll go next week!</p>
+<p xml:id="subtitle223" begin="9307500000t" end="9324166666t" region="region0" style="style0">And if we can't make it next week,</p>
+<p xml:id="subtitle224" begin="9325000000t" end="9346250000t" region="region0" style="style0">we'll simply go next month!</p>
+<p xml:id="subtitle225" begin="9359166666t" end="9394166666t" region="region0" style="style0">Papa! Did you hear<br/>where Chia's going on vacation this year?</p>
+<p xml:id="subtitle226" begin="9395000000t" end="9407083333t" region="region0" style="style0">Huh? Go where?</p>
+<p xml:id="subtitle227" begin="9407916666t" end="9443333333t" region="region0" style="style0">He's gonna go to Tokyo with his sister.</p>
+<p xml:id="subtitle228" begin="9444166666t" end="9460833333t" region="region0" style="style0">Must be one rich sister.</p>
+<p xml:id="subtitle229" begin="9467083333t" end="9484166666t" region="region0" style="style0">Where are we going, Papa?</p>
+<p xml:id="subtitle230" begin="9485000000t" end="9513333333t" region="region0" style="style0">The UK? Tokyo? Or…</p>
+<p xml:id="subtitle231" begin="9514166666t" end="9534166666t" region="region0" style="style0">Somewhere that has snow?</p>
+<p xml:id="subtitle232" begin="9535000000t" end="9559166666t" region="region0" style="style0">Huh? Has snow?</p>
+<p xml:id="subtitle233" begin="9597083333t" end="9615833333t" region="region0" style="style0">Well, not this time.</p>
+<p xml:id="subtitle234" begin="9616666666t" end="9637916666t" region="region0" style="style0">We're just gonna have to go<br/>somewhere nearby.</p>
+<p xml:id="subtitle235" begin="9647916666t" end="9671250000t" region="region0" style="style0">Somewhere nearby, huh?</p>
+<p xml:id="subtitle236" begin="9678333333t" end="9715416666t" region="region0" style="style0">Yay! That just means<br/>we can get there so much faster!</p>
+<p xml:id="subtitle237" begin="9762083333t" end="9787916666t" region="region0" style="style0">You got it!<br/>That's why I work such long hours.</p>
+<p xml:id="subtitle238" begin="9788750000t" end="9804583333t" region="region0" style="style0">The more I work, the more I save</p>
+<p xml:id="subtitle239" begin="9805416666t" end="9825416666t" region="region0" style="style0">and the sooner we can go on vacation!</p>
+<p xml:id="subtitle240" begin="9826250000t" end="9844166666t" region="region0" style="style0">Thanks for working so hard for us.</p>
+<p xml:id="subtitle241" begin="9845000000t" end="9877083333t" region="region0" style="style0">I love you so much, Papa.</p>
+<p xml:id="subtitle242" begin="9899583333t" end="9929583333t" region="region0" style="style0">You're welcome. I love you too, Pipi.</p>
+<p xml:id="subtitle243" begin="10002083333t" end="10027500000t" region="region0" style="style0">It looks like I've got a delivery request.</p>
+<p xml:id="subtitle244" begin="10040000000t" end="10057500000t" region="region0" style="style0">Can you at least stay and eat something?</p>
+<p xml:id="subtitle245" begin="10074583333t" end="10097083333t" region="region0" style="style0">If it's food,<br/>there's always room in my stomach</p>
+<p xml:id="subtitle246" begin="10097916666t" end="10117500000t" region="region0" style="style0">and my schedule.</p>
+<p xml:id="subtitle247" begin="10118333333t" end="10131250000t" region="region0" style="style0">Now let's eat up!</p>
+<p xml:id="subtitle248" begin="10132083333t" end="10163333333t" region="region0" style="style0">But Papa,<br/>promise you won't be home late now.</p>
+<p xml:id="subtitle249" begin="10164166666t" end="10173333333t" region="region0" style="style0">-Okay?<br/>-Huh?</p>
+<p xml:id="subtitle250" begin="10174166666t" end="10193333333t" region="region0" style="style0">You promised me, didn't you?</p>
+<p xml:id="subtitle251" begin="10194166666t" end="10229166666t" region="region0" style="style0">You said that we'd read the book together<br/>before we go to bed.</p>
+<p xml:id="subtitle252" begin="10240416666t" end="10267083333t" region="region0" style="style0">Yeah, sure thing.<br/>I'll try to be quick, okay?</p>
+<p xml:id="subtitle253" begin="10267916666t" end="10297083333t" region="region0" style="style0"><span style="style1">All right. Shall we eat?</span></p>
+<p xml:id="subtitle254" begin="10495416666t" end="10532083333t" region="region0" style="style0"><span style="style1">THE ADVENTURES OF PAPA PIPI</span></p>
+<p xml:id="subtitle255" begin="10827500000t" end="10841250000t" region="region0" style="style0">WARNI KINDERGARTEN</p>
+<p xml:id="subtitle256" begin="10842083333t" end="10855833333t" region="region0" style="style0">SCHOOL BUS</p>
+<p xml:id="subtitle257" begin="11322916666t" end="11337500000t" region="region0" style="style0">SCHOOL BUS</p>
+<p xml:id="subtitle258" begin="11379166666t" end="11414583333t" region="region0" style="style0">SCHOOL BUS</p>
+<p xml:id="subtitle259" begin="11652916666t" end="11719166666t" region="region0" style="style0">SCHOOL BUS</p>
+<p xml:id="subtitle260" begin="11736250000t" end="11766250000t" region="region0" style="style0">All that and still not enough.</p>
+<p xml:id="subtitle261" begin="11787500000t" end="11806250000t" region="region0" style="style0"><span style="style1">Your child doesn't like reading?</span></p>
+<p xml:id="subtitle262" begin="11807083333t" end="11827500000t" region="region0" style="style0"><span style="style1">Spending all of their time on the phone?</span></p>
+<p xml:id="subtitle263" begin="11828333333t" end="11864583333t" region="region0" style="style0"><span style="style1">Then get your copy</span><br/><span style="style1">of </span>The Adventures of Papa Pipi <span style="style1">now!</span></p>
+<p xml:id="subtitle264" begin="11865416666t" end="11906250000t" region="region0" style="style0"><span style="style1">Guaranteed to entertain your child</span><br/><span style="style1">and their parents too.</span></p>
+<p xml:id="subtitle265" begin="11962083333t" end="11981666666t" region="region0" style="style0"><span style="style1">You go eat it yourself!</span></p>
+<p xml:id="subtitle266" begin="12204583333t" end="12253333333t" region="region0" style="style0">Activating Simulation Power!</p>
+<p xml:id="subtitle267" begin="12279166666t" end="12305833333t" region="region0" style="style0">Oh no! The simulation's already begun!</p>
+<p xml:id="subtitle268" begin="12306666666t" end="12328750000t" region="region0" style="style0">Hurry! We need to shut<br/>that Power Sphera down!</p>
+<p xml:id="subtitle269" begin="12350416666t" end="12364583333t" region="region0" style="style0">YonB!</p>
+<p xml:id="subtitle270" begin="12365416666t" end="12376250000t" region="region0" style="style0">Where are you?</p>
+<p xml:id="subtitle271" begin="12377083333t" end="12396666666t" region="region0" style="style0"><span style="style1">Time to initiate Plan B!</span></p>
+<p xml:id="subtitle272" begin="12440416666t" end="12457500000t" region="region0" style="style0">You're too late!</p>
+<p xml:id="subtitle273" begin="12492916666t" end="12501250000t" region="region0" style="style0">Boss!</p>
+<p xml:id="subtitle274" begin="12548750000t" end="12571250000t" region="region0" style="style0">Put me down! Let me go!</p>
+<p xml:id="subtitle275" begin="12579166666t" end="12587916666t" region="region0" style="style0">Help me, Boss!</p>
+<p xml:id="subtitle276" begin="12594166666t" end="12608333333t" region="region0" style="style0">Zila's gonna fall!</p>
+<p xml:id="subtitle277" begin="12653333333t" end="12671250000t" region="region0" style="style0">Huh? Above you!</p>
+<p xml:id="subtitle278" begin="12811250000t" end="12840000000t" region="region0" style="style0">Is the mind control apparatus in place?</p>
+<p xml:id="subtitle279" begin="12840833333t" end="12852083333t" region="region0" style="style0">-Ready, Boss!<br/>-Ready, Boss!</p>
+<p xml:id="subtitle280" begin="12852916666t" end="12883333333t" region="region0" style="style0">Then begin the transformation<br/>and attack them!</p>
+<p xml:id="subtitle281" begin="12884166666t" end="12912500000t" region="region0" style="style0">-Yes, Boss!<br/>-Hurry!</p>
+<p xml:id="subtitle282" begin="12913333333t" end="12943333333t" region="region0" style="style0">They're getting<br/>a simulation transformation.</p>
+<p xml:id="subtitle283" begin="12956666666t" end="12986666666t" region="region0" style="style0">Hey, my body! What's happening?</p>
+<p xml:id="subtitle284" begin="13039583333t" end="13048750000t" region="region0" style="style0">Help!</p>
+<p xml:id="subtitle285" begin="13132083333t" end="13150833333t" region="region0" style="style0">What? What's happening to me?</p>
+<p xml:id="subtitle286" begin="13157916666t" end="13166666666t" region="region0" style="style0">No!</p>
+<p xml:id="subtitle287" begin="13183750000t" end="13197500000t" region="region0" style="style0">Oh no! Hold on tight!</p>
+<p xml:id="subtitle288" begin="13297500000t" end="13327083333t" region="region0" style="style0">Zola!</p>
+<p xml:id="subtitle289" begin="13430416666t" end="13446250000t" region="region0" style="style0">Oh no!</p>
+<p xml:id="subtitle290" begin="13479583333t" end="13492083333t" region="region0" style="style0">No!</p>
+<p xml:id="subtitle291" begin="13586666666t" end="13597083333t" region="region0" style="style0">Don't!</p>
+<p xml:id="subtitle292" begin="13597916666t" end="13617916666t" region="region0" style="style0">Huh? Mama?</p>
+<p xml:id="subtitle293" begin="13618750000t" end="13632500000t" region="region0" style="style0">Huh? Don't do what?</p>
+<p xml:id="subtitle294" begin="13633333333t" end="13664583333t" region="region0" style="style0">And you shouldn't be sleeping in the van.<br/>It isn't safe.</p>
+<p xml:id="subtitle295" begin="13665416666t" end="13693750000t" region="region0" style="style0">I just closed my eyes for a second.</p>
+<p xml:id="subtitle296" begin="13694583333t" end="13723333333t" region="region0" style="style0">Yeah, well,<br/>this isn't the best place for that.</p>
+<p xml:id="subtitle297" begin="13741250000t" end="13757916666t" region="region0" style="style0">Is Pipi already asleep?</p>
+<p xml:id="subtitle298" begin="13758750000t" end="13781666666t" region="region0" style="style0">Yeah, she really wanted<br/>to read the book with you,</p>
+<p xml:id="subtitle299" begin="13782500000t" end="13800416666t" region="region0" style="style0">but it got too late.</p>
+<p xml:id="subtitle300" begin="14110833333t" end="14148750000t" region="region0" style="style0">Hey, you don't have<br/>to push yourself so hard for our sake,</p>
+<p xml:id="subtitle301" begin="14149583333t" end="14165833333t" region="region0" style="style0">taking on all these jobs.</p>
+<p xml:id="subtitle302" begin="14166666666t" end="14197083333t" region="region0" style="style0">We can go on vacation some other time.</p>
+<p xml:id="subtitle303" begin="14208750000t" end="14237916666t" region="region0" style="style0">Poor Pipi. She really wants a vacation.</p>
+<p xml:id="subtitle304" begin="14238750000t" end="14252916666t" region="region0" style="style0">It's okay, Papa.</p>
+<p xml:id="subtitle305" begin="14253750000t" end="14275000000t" region="region0" style="style0">She'll understand.</p>
+<p xml:id="subtitle306" begin="14275833333t" end="14293750000t" region="region0" style="style0">Just hang in there, okay?</p>
+<p xml:id="subtitle307" begin="14294583333t" end="14320000000t" region="region0" style="style0">I know Pipi will understand,<br/>but it's just…</p>
+<p xml:id="subtitle308" begin="14320833333t" end="14347500000t" region="region0" style="style0">It's my heart that can't take it.</p>
+<p xml:id="subtitle309" begin="14348333333t" end="14390416666t" region="region0" style="style0">This holiday,<br/>my parents are taking me to Dubai!</p>
+<p xml:id="subtitle310" begin="14391250000t" end="14405833333t" region="region0" style="style0">Where are you going, Chia?</p>
+<p xml:id="subtitle311" begin="14406666666t" end="14438333333t" region="region0" style="style0">I'm going to Tokyo with my big sister.</p>
+<p xml:id="subtitle312" begin="14439166666t" end="14458333333t" region="region0" style="style0">Wow! Sounds fun!</p>
+<p xml:id="subtitle313" begin="14459166666t" end="14475000000t" region="region0" style="style0">Where are you going, Otoi?</p>
+<p xml:id="subtitle314" begin="14475833333t" end="14515000000t" region="region0" style="style0">We're going on a family trip<br/>all the way to the corner store.</p>
+<p xml:id="subtitle315" begin="14515833333t" end="14538333333t" region="region0" style="style0">Huh? To the corner store?</p>
+<p xml:id="subtitle316" begin="14539166666t" end="14565833333t" region="region0" style="style0">It's okay. I'm grateful.</p>
+<p xml:id="subtitle317" begin="14566666666t" end="14578333333t" region="region0" style="style0">And you, Melur?</p>
+<p xml:id="subtitle318" begin="14579166666t" end="14596666666t" region="region0" style="style0">I'm going back to my hometown.</p>
+<p xml:id="subtitle319" begin="14602916666t" end="14614583333t" region="region0" style="style0">And where's your hometown?</p>
+<p xml:id="subtitle320" begin="14615416666t" end="14630000000t" region="region0" style="style0">-London.<br/>-Huh?</p>
+<p xml:id="subtitle321" begin="14630833333t" end="14669583333t" region="region0" style="style0">-London?<br/>-I can't believe you're going to Europe!</p>
+<p xml:id="subtitle322" begin="14670416666t" end="14682083333t" region="region0" style="style0"><span style="style1">I feel bad for Pipi.</span></p>
+<p xml:id="subtitle323" begin="14682916666t" end="14705000000t" region="region0" style="style0">All of her friends get to travel<br/>this break.</p>
+<p xml:id="subtitle324" begin="14705833333t" end="14727083333t" region="region0" style="style0">Okay, here.</p>
+<p xml:id="subtitle325" begin="14727916666t" end="14751250000t" region="region0" style="style0">Cookies? I'm not really hungry.</p>
+<p xml:id="subtitle326" begin="14752083333t" end="14772916666t" region="region0" style="style0">No, not cookies.</p>
+<p xml:id="subtitle327" begin="14773750000t" end="14800416666t" region="region0" style="style0">-Huh?<br/>-It's my personal savings.</p>
+<p xml:id="subtitle328" begin="14801250000t" end="14822916666t" region="region0" style="style0">Combined with yours, is it enough?</p>
+<p xml:id="subtitle329" begin="14882500000t" end="14906250000t" region="region0" style="style0">Huh? What's the matter?</p>
+<p xml:id="subtitle330" begin="14907083333t" end="14923333333t" region="region0" style="style0">Don't you think it's enough?</p>
+<p xml:id="subtitle331" begin="14965833333t" end="14995416666t" region="region0" style="style0">Thank you! Of course it's enough!</p>
+<p xml:id="subtitle332" begin="15006250000t" end="15017916666t" region="region0" style="style0">You're welcome.</p>
+<p xml:id="subtitle333" begin="15024583333t" end="15035833333t" region="region0" style="style0">Thank you.</p>
+<p xml:id="subtitle334" begin="15036666666t" end="15059583333t" region="region0" style="style0">You've always been here, whatever happens.</p>
+<p xml:id="subtitle335" begin="15060416666t" end="15083750000t" region="region0" style="style0">Okay, enough crying.</p>
+<p xml:id="subtitle336" begin="15084583333t" end="15105833333t" region="region0" style="style0"><span style="style1">I want my manly man back.</span></p>
+<p xml:id="subtitle337" begin="15144583333t" end="15167083333t" region="region0" style="style0">Zola and Zila.</p>
+<p xml:id="subtitle338" begin="15242500000t" end="15257083333t" region="region0" style="style0">BEWARE, WILDLIFE CROSSING AREA</p>
+<p xml:id="subtitle339" begin="15263750000t" end="15294583333t" region="region0" style="style0">I'm so lucky to have<br/>such a supportive wife like Zila.</p>
+<p xml:id="subtitle340" begin="15295416666t" end="15310416666t" region="region0" style="style0">Just you wait, Pipi.</p>
+<p xml:id="subtitle341" begin="15311250000t" end="15333333333t" region="region0" style="style0">I'll save up enough soon.</p>
+<p xml:id="subtitle342" begin="15347916666t" end="15369583333t" region="region0" style="style0">Oh? It's gonna rain!</p>
+<p xml:id="subtitle343" begin="15370416666t" end="15392083333t" region="region0" style="style0">Oh no.<br/>I've got one last delivery to make.</p>
+<p xml:id="subtitle344" begin="15408750000t" end="15420416666t" region="region0" style="style0">Oh no!</p>
+<p xml:id="subtitle345" begin="15725416666t" end="15748333333t" region="region0" style="style0">What? Oh no!</p>
+<p xml:id="subtitle346" begin="15749166666t" end="15770416666t" region="region0" style="style0">How am I gonna pay for all this stuff?</p>
+<p xml:id="subtitle347" begin="15810000000t" end="15826250000t" region="region0" style="style0">My phone.</p>
+<p xml:id="subtitle348" begin="16239166666t" end="16264166666t" region="region0" style="style0">Bro! Are you okay, bro?</p>
+<p xml:id="subtitle349" begin="16276250000t" end="16295416666t" region="region0" style="style0">-That doesn't look good, does it?<br/>-Yeah.</p>
+<p xml:id="subtitle350" begin="16296250000t" end="16324166666t" region="region0" style="style0">The front tire just blew out on me.</p>
+<p xml:id="subtitle351" begin="16331666666t" end="16354583333t" region="region0" style="style0">Huh? Zola?</p>
+<p xml:id="subtitle352" begin="16355416666t" end="16367500000t" region="region0" style="style0">Zola, is that you?</p>
+<p xml:id="subtitle353" begin="16368333333t" end="16399583333t" region="region0" style="style0">Huh? Yeah, I am Papa Zola!</p>
+<p xml:id="subtitle354" begin="16400416666t" end="16419166666t" region="region0" style="style0">The enemy of evil…</p>
+<p xml:id="subtitle355" begin="16420000000t" end="16443333333t" region="region0" style="style0">and the defender of justice.</p>
+<p xml:id="subtitle356" begin="16444166666t" end="16460833333t" region="region0" style="style0">And who are you, kind sir?</p>
+<p xml:id="subtitle357" begin="16467500000t" end="16483333333t" region="region0" style="style0">What's with the &quot;kind sir&quot;?</p>
+<p xml:id="subtitle358" begin="16484166666t" end="16507916666t" region="region0" style="style0">It's me, YonB. Duh!</p>
+<p xml:id="subtitle359" begin="16508750000t" end="16524166666t" region="region0" style="style0">You don't recognize me?</p>
+<p xml:id="subtitle360" begin="16525000000t" end="16540000000t" region="region0" style="style0">YonB?</p>
+<p xml:id="subtitle361" begin="16605833333t" end="16628750000t" region="region0" style="style0">You really don't remember me?</p>
+<p xml:id="subtitle362" begin="16629583333t" end="16660416666t" region="region0" style="style0">Some friend you are. Oh, well.</p>
+<p xml:id="subtitle363" begin="16661250000t" end="16678333333t" region="region0" style="style0">Wait. We used to be friends?</p>
+<p xml:id="subtitle364" begin="16679166666t" end="16702083333t" region="region0" style="style0">Like schoolmates? Housemates?<br/>Or roommates?</p>
+<p xml:id="subtitle365" begin="16766250000t" end="16797916666t" region="region0" style="style0">The truth is, we were teammates.</p>
+<p xml:id="subtitle366" begin="16798750000t" end="16824583333t" region="region0" style="style0">Here, see this old photo of you?</p>
+<p xml:id="subtitle367" begin="16859166666t" end="16873333333t" region="region0" style="style0">I used to look good.</p>
+<p xml:id="subtitle368" begin="16887083333t" end="16920416666t" region="region0" style="style0">Huh? Wait, isn't that my wife?</p>
+<p xml:id="subtitle369" begin="16969166666t" end="16977500000t" region="region0" style="style0">Ow!</p>
+<p xml:id="subtitle370" begin="17018750000t" end="17039166666t" region="region0" style="style0">Move your skinny butt, new recruit!</p>
+<p xml:id="subtitle371" begin="17146666666t" end="17176666666t" region="region0" style="style0">Give me a chance. It's my first day!</p>
+<p xml:id="subtitle372" begin="17230833333t" end="17246250000t" region="region0" style="style0">You failed!</p>
+<p xml:id="subtitle373" begin="17247083333t" end="17280000000t" region="region0" style="style0">Sorry about this.<br/>It's standard protocol to take photos.</p>
+<p xml:id="subtitle374" begin="17332083333t" end="17350000000t" region="region0" style="style0">Hey, water?</p>
+<p xml:id="subtitle375" begin="17357083333t" end="17376250000t" region="region0" style="style0">Appreciate it, Ms. Zila.</p>
+<p xml:id="subtitle376" begin="17414166666t" end="17445833333t" region="region0" style="style0">That one, huh? I took that picture myself.</p>
+<p xml:id="subtitle377" begin="17446666666t" end="17475000000t" region="region0" style="style0">That's a shot of you and Zila<br/>from your first day with the team.</p>
+<p xml:id="subtitle378" begin="17475833333t" end="17497083333t" region="region0" style="style0">Team? What kind of team were we?</p>
+<p xml:id="subtitle379" begin="17510833333t" end="17528750000t" region="region0" style="style0">The team known as…</p>
+<p xml:id="subtitle380" begin="17529583333t" end="17555416666t" region="region0" style="style0">PAPA.</p>
+<p xml:id="subtitle381" begin="17556250000t" end="17573750000t" region="region0" style="style0">PAPA?</p>
+<p xml:id="subtitle382" begin="17574583333t" end="17611250000t" region="region0" style="style0">Yeah, the Protect and Prevent Agency.</p>
+<p xml:id="subtitle383" begin="17612083333t" end="17635000000t" region="region0" style="style0">Huh? Protect and prevent from what?</p>
+<p xml:id="subtitle384" begin="17635833333t" end="17658750000t" region="region0" style="style0">From alien invasions, clearly.</p>
+<p xml:id="subtitle385" begin="17659583333t" end="17672916666t" region="region0" style="style0">Here, look at this.</p>
+<p xml:id="subtitle386" begin="17710000000t" end="17746666666t" region="region0" style="style0">They've actually been on Earth<br/>for a long time,</p>
+<p xml:id="subtitle387" begin="17747500000t" end="17772083333t" region="region0" style="style0">living in plain sight.</p>
+<p xml:id="subtitle388" begin="17772916666t" end="17787500000t" region="region0" style="style0">And our crew</p>
+<p xml:id="subtitle389" begin="17788333333t" end="17820000000t" region="region0" style="style0">was handpicked to be PAPA operatives.</p>
+<p xml:id="subtitle390" begin="17830416666t" end="17842083333t" region="region0" style="style0">Are you serious?</p>
+<p xml:id="subtitle391" begin="17842916666t" end="17879583333t" region="region0" style="style0">Absolutely! This bus was our old base.</p>
+<p xml:id="subtitle392" begin="17880416666t" end="17903750000t" region="region0" style="style0">I was Papa YonB.</p>
+<p xml:id="subtitle393" begin="17904583333t" end="17925416666t" region="region0" style="style0">And you, Papa Zola.</p>
+<p xml:id="subtitle394" begin="17940000000t" end="17969166666t" region="region0" style="style0">But if that's true, does that mean…</p>
+<p xml:id="subtitle395" begin="17970000000t" end="17992083333t" region="region1" style="style0">Mama is Papa Zila?</p>
+<p xml:id="subtitle396" begin="17992916666t" end="18021250000t" region="region0" style="style0">Sheesh, what are you babbling on about?</p>
+<p xml:id="subtitle397" begin="18022083333t" end="18034583333t" region="region0" style="style0">Hey, it's true!</p>
+<p xml:id="subtitle398" begin="18035416666t" end="18062916666t" region="region0" style="style0">You are Papa Zila.<br/>Look at the photos here!</p>
+<p xml:id="subtitle399" begin="18063750000t" end="18097916666t" region="region0" style="style0">That's impossible.<br/>How come I don't remember any of this?</p>
+<p xml:id="subtitle400" begin="18098750000t" end="18110000000t" region="region0" style="style0">It's true, Zila.</p>
+<p xml:id="subtitle401" begin="18110833333t" end="18137916666t" region="region0" style="style0">You were Team PAPA's expert on weapons,</p>
+<p xml:id="subtitle402" begin="18138750000t" end="18163750000t" region="region0" style="style0">psychology, and covert intelligence.</p>
+<p xml:id="subtitle403" begin="18164583333t" end="18175833333t" region="region0" style="style0">That's awesome.</p>
+<p xml:id="subtitle404" begin="18176666666t" end="18197500000t" region="region0" style="style0">What about me? What was I good at?</p>
+<p xml:id="subtitle405" begin="18198333333t" end="18212916666t" region="region0" style="style0">Mostly…</p>
+<p xml:id="subtitle406" begin="18213750000t" end="18229166666t" region="region0" style="style0">making excuses.</p>
+<p xml:id="subtitle407" begin="18238333333t" end="18261250000t" region="region0" style="style0">It's okay.<br/>You were just a rookie then, you know?</p>
+<p xml:id="subtitle408" begin="18262083333t" end="18291250000t" region="region0" style="style0"><span style="style1">We were training you</span><br/><span style="style1">to be an extraction expert.</span></p>
+<p xml:id="subtitle409" begin="18292083333t" end="18311250000t" region="region0" style="style0">Oh shoot, just a rookie?</p>
+<p xml:id="subtitle410" begin="18312083333t" end="18325833333t" region="region0" style="style0">Hey, were you a rookie too?</p>
+<p xml:id="subtitle411" begin="18326666666t" end="18345833333t" region="region0" style="style0">Hey, excuse me?</p>
+<p xml:id="subtitle412" begin="18346666666t" end="18378750000t" region="region0" style="style0">I was our team's expert<br/>on gadgets and tech.</p>
+<p xml:id="subtitle413" begin="18379583333t" end="18397916666t" region="region0" style="style0">You know that mask<br/>you're wearing right now?</p>
+<p xml:id="subtitle414" begin="18398750000t" end="18412083333t" region="region0" style="style0">I invented it.</p>
+<p xml:id="subtitle415" begin="18412916666t" end="18423750000t" region="region0" style="style0">Really?</p>
+<p xml:id="subtitle416" begin="18424583333t" end="18441250000t" region="region0" style="style0">Yeah, that's right, Zola.</p>
+<p xml:id="subtitle417" begin="18442083333t" end="18478333333t" region="region0" style="style0">Operatives use the mask just like yours<br/>to gather information.</p>
+<p xml:id="subtitle418" begin="18479166666t" end="18494166666t" region="region0" style="style0">Oh. And that there?</p>
+<p xml:id="subtitle419" begin="18495000000t" end="18518333333t" region="region0" style="style0">That's what I call the PAPA belt.</p>
+<p xml:id="subtitle420" begin="18519166666t" end="18544166666t" region="region0" style="style0">-It gives you Power Ups.<br/>-Huh?</p>
+<p xml:id="subtitle421" begin="18545000000t" end="18566250000t" region="region0" style="style0">Power Ups?</p>
+<p xml:id="subtitle422" begin="18567083333t" end="18579583333t" region="region0" style="style0">It doesn't do anything.</p>
+<p xml:id="subtitle423" begin="18580416666t" end="18595416666t" region="region0" style="style0">Well, not out here.</p>
+<p xml:id="subtitle424" begin="18596250000t" end="18625416666t" region="region0" style="style0">The Power Ups only work<br/>inside the simulation.</p>
+<p xml:id="subtitle425" begin="18626250000t" end="18648750000t" region="region0" style="style0">Huh? Simulation?</p>
+<p xml:id="subtitle426" begin="18649583333t" end="18661666666t" region="region0" style="style0">Yeah.</p>
+<p xml:id="subtitle427" begin="18662500000t" end="18710416666t" region="region0" style="style0">You know, using new simulation technology,<br/>aliens once tried to invade Earth.</p>
+<p xml:id="subtitle428" begin="18711250000t" end="18742500000t" region="region0" style="style0">But they didn't succeed in the end.</p>
+<p xml:id="subtitle429" begin="18743333333t" end="18775000000t" region="region0" style="style0">Well, then why don't either of us<br/>remember what happened?</p>
+<p xml:id="subtitle430" begin="18794583333t" end="18839583333t" region="region0" style="style0">Why? Because both of your memories<br/>ended up trapped inside the simulation.</p>
+<p xml:id="subtitle431" begin="18850000000t" end="18862500000t" region="region0" style="style0">-Huh?<br/>-Huh?</p>
+<p xml:id="subtitle432" begin="18863333333t" end="18877083333t" region="region0" style="style0">Our wedding picture?</p>
+<p xml:id="subtitle433" begin="18885416666t" end="18919166666t" region="region0" style="style0">Yeah. It's your and Zila's<br/>wedding picture!</p>
+<p xml:id="subtitle434" begin="18925000000t" end="18948333333t" region="region0" style="style0">But why was I wearing regular clothes?</p>
+<p xml:id="subtitle435" begin="18949166666t" end="18977083333t" region="region0" style="style0">You seriously don't remember at all?</p>
+<p xml:id="subtitle436" begin="18977916666t" end="18987083333t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle437" begin="19016666666t" end="19041666666t" region="region0" style="style0">We all knew you had a thing for Zila,</p>
+<p xml:id="subtitle438" begin="19042500000t" end="19061666666t" region="region0" style="style0">but you know how she was like.</p>
+<p xml:id="subtitle439" begin="19062500000t" end="19090833333t" region="region0" style="style0">Zila was as fierce as a lioness!</p>
+<p xml:id="subtitle440" begin="19099166666t" end="19114583333t" region="region0" style="style0">One day, out of nowhere,</p>
+<p xml:id="subtitle441" begin="19115416666t" end="19137083333t" region="region0" style="style0"><span style="style1">Zila invited us all to her wedding.</span></p>
+<p xml:id="subtitle442" begin="19137916666t" end="19158750000t" region="region0" style="style0"><span style="style1">The look you had on your face?</span></p>
+<p xml:id="subtitle443" begin="19159583333t" end="19188750000t" region="region0" style="style0"><span style="style1">You totally thought you lost her!</span></p>
+<p xml:id="subtitle444" begin="19204583333t" end="19236250000t" region="region0" style="style0">Oh no. I've lost her, YonB!</p>
+<p xml:id="subtitle445" begin="19237083333t" end="19255000000t" region="region0" style="style0">I called it, didn't I?</p>
+<p xml:id="subtitle446" begin="19255833333t" end="19283333333t" region="region0" style="style0">You should've just told her<br/>how you felt right off.</p>
+<p xml:id="subtitle447" begin="19311250000t" end="19333333333t" region="region0" style="style0">You must be the lucky groom, huh?</p>
+<p xml:id="subtitle448" begin="19334166666t" end="19353750000t" region="region0" style="style0">So? You're ready to get married?</p>
+<p xml:id="subtitle449" begin="19354583333t" end="19365416666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle450" begin="19366250000t" end="19379166666t" region="region0" style="style0">Me?</p>
+<p xml:id="subtitle451" begin="19380000000t" end="19395416666t" region="region0" style="style0">Married?</p>
+<p xml:id="subtitle452" begin="19471250000t" end="19502083333t" region="region0" style="style0">Look over here, Zola. Smile!</p>
+<p xml:id="subtitle453" begin="19502916666t" end="19520416666t" region="region0" style="style0">But it turns out, it was all a trick</p>
+<p xml:id="subtitle454" begin="19521250000t" end="19547916666t" region="region0" style="style0">to get you to marry her<br/>right then and there.</p>
+<p xml:id="subtitle455" begin="19548750000t" end="19578750000t" region="region0" style="style0">That's why you were totally underdressed.</p>
+<p xml:id="subtitle456" begin="19579583333t" end="19602083333t" region="region0" style="style0">Hey! You just wore regular clothes?</p>
+<p xml:id="subtitle457" begin="19602916666t" end="19623750000t" region="region0" style="style0">Hey, how can you be upset about that?</p>
+<p xml:id="subtitle458" begin="19624583333t" end="19637916666t" region="region0" style="style0">You don't even remember it!</p>
+<p xml:id="subtitle459" begin="19645000000t" end="19669166666t" region="region0" style="style0">You really are good at making excuses!</p>
+<p xml:id="subtitle460" begin="19670000000t" end="19707916666t" region="region0" style="style0">No wonder we don't remember.<br/>It's all starting to make sense now.</p>
+<p xml:id="subtitle461" begin="19708750000t" end="19725416666t" region="region0" style="style0">Look at that. Time for me to head out.</p>
+<p xml:id="subtitle462" begin="19726250000t" end="19739583333t" region="region0" style="style0">Hey, hold up!</p>
+<p xml:id="subtitle463" begin="19747500000t" end="19761666666t" region="region0" style="style0">You can't just leave like this.</p>
+<p xml:id="subtitle464" begin="19762500000t" end="19781666666t" region="region0" style="style0">I've still got a million questions<br/>to ask you!</p>
+<p xml:id="subtitle465" begin="19782500000t" end="19803750000t" region="region0" style="style0">Nope, sorry. I can't.</p>
+<p xml:id="subtitle466" begin="19804583333t" end="19821666666t" region="region0" style="style0">I've gotta get going. I'm already late.</p>
+<p xml:id="subtitle467" begin="19822500000t" end="19849583333t" region="region0" style="style0">Huh? You're late? Late for what?</p>
+<p xml:id="subtitle468" begin="19855000000t" end="19875416666t" region="region0" style="style0">You're late too.<br/>You're supposed to pick up Pipi.</p>
+<p xml:id="subtitle469" begin="19907083333t" end="19918333333t" region="region0" style="style0">You're so right!</p>
+<p xml:id="subtitle470" begin="19919166666t" end="19940416666t" region="region0" style="style0">What am I going to tell Pipi now?</p>
+<p xml:id="subtitle471" begin="19941250000t" end="19967083333t" region="region0" style="style0">And our vacation's canceled!</p>
+<p xml:id="subtitle472" begin="19977500000t" end="19988333333t" region="region0" style="style0">Hang on.</p>
+<p xml:id="subtitle473" begin="19989166666t" end="20013750000t" region="region0" style="style0">You planned a vacation<br/>for the whole family?</p>
+<p xml:id="subtitle474" begin="20025416666t" end="20043333333t" region="region0" style="style0">Yeah, but that's not happening now, YonB.</p>
+<p xml:id="subtitle475" begin="20044166666t" end="20059583333t" region="region0" style="style0">I've got no money left.</p>
+<p xml:id="subtitle476" begin="20060416666t" end="20078333333t" region="region0" style="style0">I had to pay for the failed delivery</p>
+<p xml:id="subtitle477" begin="20079166666t" end="20100833333t" region="region0" style="style0">and I still have to fix my bike.</p>
+<p xml:id="subtitle478" begin="20101666666t" end="20118750000t" region="region0" style="style0">Why didn't you tell me sooner?</p>
+<p xml:id="subtitle479" begin="20119583333t" end="20142500000t" region="region0" style="style0">That's what good friends are for.<br/>You know that.</p>
+<p xml:id="subtitle480" begin="20143333333t" end="20157083333t" region="region0" style="style0">I'm going on a trip too</p>
+<p xml:id="subtitle481" begin="20157916666t" end="20182500000t" region="region0" style="style0">and I was just heading over<br/>to my campsite, in fact.</p>
+<p xml:id="subtitle482" begin="20183333333t" end="20205833333t" region="region0" style="style0">-Your campsite?<br/>-That's right.</p>
+<p xml:id="subtitle483" begin="20206666666t" end="20236666666t" region="region0" style="style0">Hey, how about you guys join me out there?</p>
+<p xml:id="subtitle484" begin="20237500000t" end="20259583333t" region="region0" style="style0">That way, I can tell you<br/>the rest of the story.</p>
+<p xml:id="subtitle485" begin="20260416666t" end="20275416666t" region="region0" style="style0">Come on.</p>
+<p xml:id="subtitle486" begin="20276250000t" end="20293333333t" region="region0" style="style0">Come on!</p>
+<p xml:id="subtitle487" begin="20355416666t" end="20384583333t" region="region0" style="style0">WARNI KINDERGARTEN</p>
+<p xml:id="subtitle488" begin="20405000000t" end="20426250000t" region="region0" style="style0">Huh? Mama?</p>
+<p xml:id="subtitle489" begin="20427083333t" end="20450416666t" region="region0" style="style0">Wait, you came to pick me up too?<br/>Why are you here?</p>
+<p xml:id="subtitle490" begin="20451250000t" end="20485416666t" region="region0" style="style0">Because we're going on a vacation!</p>
+<p xml:id="subtitle491" begin="20486250000t" end="20500416666t" region="region0" style="style0">Wow!</p>
+<p xml:id="subtitle492" begin="20501250000t" end="20527083333t" region="region0" style="style0">Excuse me.<br/>But what about all of us, mister?</p>
+<p xml:id="subtitle493" begin="20535833333t" end="20556250000t" region="region0" style="style0">Don't worry,<br/>I'll still drop you kids off too.</p>
+<p xml:id="subtitle494" begin="20557083333t" end="20580000000t" region="region0" style="style0">-Yay!<br/>-Now hurry up, all aboard!</p>
+<p xml:id="subtitle495" begin="20694583333t" end="20722916666t" region="region0" style="style0">Bye! Happy holidays, Pipi!</p>
+<p xml:id="subtitle496" begin="20723750000t" end="20750833333t" region="region0" style="style0">Bye, Pipi! Have a nice trip!</p>
+<p xml:id="subtitle497" begin="21416666666t" end="21446250000t" region="region0" style="style0">Based on all the intelligence gathered<br/>by Operative Zila,</p>
+<p xml:id="subtitle498" begin="21447083333t" end="21478750000t" region="region0" style="style0">we've learned alien invaders<br/>will use a Power Sphera</p>
+<p xml:id="subtitle499" begin="21479583333t" end="21505416666t" region="region0" style="style0">to activate a Simulation Dome<br/>that will alter reality</p>
+<p xml:id="subtitle500" begin="21506250000t" end="21522500000t" region="region0" style="style0">in major cities around the world</p>
+<p xml:id="subtitle501" begin="21523333333t" end="21564583333t" region="region0" style="style0">to transforming people into monsters<br/>only they can control.</p>
+<p xml:id="subtitle502" begin="21575833333t" end="21606250000t" region="region0" style="style0">We believe their mission is<br/>to completely take over humankind</p>
+<p xml:id="subtitle503" begin="21607083333t" end="21645416666t" region="region0" style="style0">by changing the planet into a game world<br/>they can manipulate at will.</p>
+<p xml:id="subtitle504" begin="21651666666t" end="21681666666t" region="region0" style="style0">And after their plan ultimately succeeds,</p>
+<p xml:id="subtitle505" begin="21682500000t" end="21723333333t" region="region0" style="style0">they'll be able to colonize the Earth<br/>and turn it into their new home planet.</p>
+<p xml:id="subtitle506" begin="21736666666t" end="21750000000t" region="region0" style="style0">That sounds awful.</p>
+<p xml:id="subtitle507" begin="21750833333t" end="21772916666t" region="region0" style="style0">So what are we going to do<br/>to stop their invasion?</p>
+<p xml:id="subtitle508" begin="21773750000t" end="21801250000t" region="region0" style="style0">The simulations have to succeed<br/>at every location.</p>
+<p xml:id="subtitle509" begin="21802083333t" end="21827083333t" region="region0" style="style0">If even one of them fails,<br/>things will cascade</p>
+<p xml:id="subtitle510" begin="21827916666t" end="21854583333t" region="region0" style="style0">across the entire network<br/>and kick it down,</p>
+<p xml:id="subtitle511" begin="21855416666t" end="21872916666t" region="region0" style="style0">right along with their plans.</p>
+<p xml:id="subtitle512" begin="21873750000t" end="21893333333t" region="region0" style="style0">And for that reason,</p>
+<p xml:id="subtitle513" begin="21894166666t" end="21916666666t" region="region0" style="style0">our primary objective is<br/>to stop the aliens</p>
+<p xml:id="subtitle514" begin="21917500000t" end="21947916666t" region="region0" style="style0">from activating the Power Sphera,<br/>no matter the cost.</p>
+<p xml:id="subtitle515" begin="21948750000t" end="21982500000t" region="region0" style="style0">If they manage to activate<br/>the Simulation Dome, what then?</p>
+<p xml:id="subtitle516" begin="21983333333t" end="22003333333t" region="region0" style="style0">We'll have to go to Plan B.</p>
+<p xml:id="subtitle517" begin="22004166666t" end="22025416666t" region="region0" style="style0">We'll go straight into the heart…</p>
+<p xml:id="subtitle518" begin="22057916666t" end="22085000000t" region="region0" style="style0">of the Simulation Dome.</p>
+<p xml:id="subtitle519" begin="22085833333t" end="22112500000t" region="region0" style="style0">Go into the dome itself? That means…</p>
+<p xml:id="subtitle520" begin="22113333333t" end="22145833333t" region="region0" style="style0">It means that at least some of us<br/>will get transformed into monsters.</p>
+<p xml:id="subtitle521" begin="22146666666t" end="22177500000t" region="region0" style="style0">Correct. Some operatives should be able<br/>to avoid being turned.</p>
+<p xml:id="subtitle522" begin="22178333333t" end="22210000000t" region="region0" style="style0">Whoever's left will locate<br/>and move the Power Sphera</p>
+<p xml:id="subtitle523" begin="22210833333t" end="22234166666t" region="region0" style="style0">as far from the dome as possible.</p>
+<p xml:id="subtitle524" begin="22235000000t" end="22259166666t" region="region0" style="style0">Once that's done,<br/>we can activate the Simultrap</p>
+<p xml:id="subtitle525" begin="22260000000t" end="22281250000t" region="region0" style="style0">and capture the simulation with it.</p>
+<p xml:id="subtitle526" begin="22282083333t" end="22316250000t" region="region0" style="style0">With any luck, things should<br/>go back to normal after we do that.</p>
+<p xml:id="subtitle527" begin="22317083333t" end="22357500000t" region="region0" style="style0">Okay. Once inside,<br/>things are gamey… Game-like.</p>
+<p xml:id="subtitle528" begin="22358333333t" end="22397500000t" region="region0" style="style0">And the players inside the dome<br/>only have three lives to lose.</p>
+<p xml:id="subtitle529" begin="22398333333t" end="22423750000t" region="region0" style="style0">If we run out of lives, what then?</p>
+<p xml:id="subtitle530" begin="22443750000t" end="22472500000t" region="region0" style="style0">You'll be lost forever<br/>inside the simulation.</p>
+<p xml:id="subtitle531" begin="22507916666t" end="22555000000t" region="region0" style="style0">Don't worry. YonB will be providing us<br/>with all necessary Power Ups and weapons.</p>
+<p xml:id="subtitle532" begin="22567083333t" end="22575833333t" region="region0" style="style0">Correct.</p>
+<p xml:id="subtitle533" begin="22576666666t" end="22598333333t" region="region0" style="style0">Using your PAPA belts as a conduit,</p>
+<p xml:id="subtitle534" begin="22599166666t" end="22627916666t" region="region0" style="style0">I'll be delivering Power Ups<br/>to all of you.</p>
+<p xml:id="subtitle535" begin="22654583333t" end="22691666666t" region="region0" style="style0">Wow. It really does seem like a game.</p>
+<p xml:id="subtitle536" begin="22692500000t" end="22717083333t" region="region0" style="style0">Well, that was the plan at least.</p>
+<p xml:id="subtitle537" begin="22717916666t" end="22748750000t" region="region0" style="style0">Who would've guessed Kachax<br/>would bail with the Power Sphera</p>
+<p xml:id="subtitle538" begin="22749583333t" end="22771250000t" region="region0" style="style0">and leave you two trapped inside?</p>
+<p xml:id="subtitle539" begin="22783333333t" end="22810833333t" region="region0" style="style0">Is there really no way for us<br/>to get our memories back?</p>
+<p xml:id="subtitle540" begin="22811666666t" end="22835000000t" region="region0" style="style0">Get you back your memories?</p>
+<p xml:id="subtitle541" begin="22842916666t" end="22863333333t" region="region0" style="style0">Maybe we can use the Simultrap to do that.</p>
+<p xml:id="subtitle542" begin="22864166666t" end="22888333333t" region="region0" style="style0">It's a device of my own brilliant design.</p>
+<p xml:id="subtitle543" begin="22889166666t" end="22927083333t" region="region0" style="style0">But we would need to receive clearance<br/>from PAPA Headquarters first.</p>
+<p xml:id="subtitle544" begin="22927916666t" end="22950416666t" region="region0" style="style0">PAPA team is still active?</p>
+<p xml:id="subtitle545" begin="22951250000t" end="22979166666t" region="region0" style="style0">Of course it is.<br/>And with new Operatives too.</p>
+<p xml:id="subtitle546" begin="22980000000t" end="22989166666t" region="region0" style="style0">If it wasn't,</p>
+<p xml:id="subtitle547" begin="22990000000t" end="23014583333t" region="region0" style="style0">who else would protect the planet<br/>from alien invasions?</p>
+<p xml:id="subtitle548" begin="23022083333t" end="23045833333t" region="region0" style="style0">Well, now that I know all of this,<br/>I guess I could.</p>
+<p xml:id="subtitle549" begin="23046666666t" end="23079166666t" region="region0" style="style0">Though I don't know how good I'd do<br/>since I don't remember my training.</p>
+<p xml:id="subtitle550" begin="23089166666t" end="23105000000t" region="region0" style="style0">-I wonder where Papa is.<br/>-That's right.</p>
+<p xml:id="subtitle551" begin="23105833333t" end="23140416666t" region="region0" style="style0">Operatives from back in the day,<br/>Zola and Zila.</p>
+<p xml:id="subtitle552" begin="23141250000t" end="23151666666t" region="region0" style="style0">Check our database.</p>
+<p xml:id="subtitle553" begin="23152500000t" end="23176250000t" region="region0" style="style0">They lost their memories<br/>in the last invasion.</p>
+<p xml:id="subtitle554" begin="23177083333t" end="23204583333t" region="region0" style="style0">Yup, tomorrow.</p>
+<p xml:id="subtitle555" begin="23212500000t" end="23234166666t" region="region0" style="style0">Okay. Zola, Zila.</p>
+<p xml:id="subtitle556" begin="23235000000t" end="23267916666t" region="region0" style="style0">They'll meet us tomorrow<br/>for the identity confirmation process.</p>
+<p xml:id="subtitle557" begin="23268750000t" end="23279583333t" region="region0" style="style0">Thank you!</p>
+<p xml:id="subtitle558" begin="23280416666t" end="23302083333t" region="region0" style="style0">Hopefully, I can get my memories back<br/>with that thing.</p>
+<p xml:id="subtitle559" begin="23302916666t" end="23337916666t" region="region0" style="style0">Then I'll be an operative again, right?<br/>I'm running out of gigs anyway.</p>
+<p xml:id="subtitle560" begin="23338750000t" end="23367916666t" region="region0" style="style0">Wait, you? An operative?</p>
+<p xml:id="subtitle561" begin="23422916666t" end="23445416666t" region="region0" style="style0">Hey, why not? Think I can't?</p>
+<p xml:id="subtitle562" begin="23480000000t" end="23494166666t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle563" begin="23495000000t" end="23535000000t" region="region0" style="style0">You said that<br/>you'd read me a bedtime story.</p>
+<p xml:id="subtitle564" begin="23577083333t" end="23605416666t" region="region0" style="style0">Okay, folks. It's time for me to snooze.</p>
+<p xml:id="subtitle565" begin="23606250000t" end="23621666666t" region="region0" style="style0">As for the three of you,</p>
+<p xml:id="subtitle566" begin="23622500000t" end="23637083333t" region="region0" style="style0">try to enjoy yourselves, okay?</p>
+<p xml:id="subtitle567" begin="23637916666t" end="23659166666t" region="region0" style="style0">Tata, titi, tutu!</p>
+<p xml:id="subtitle568" begin="23660000000t" end="23677083333t" region="region0" style="style0">YonB signing off.</p>
+<p xml:id="subtitle569" begin="23693333333t" end="23704583333t" region="region0" style="style0">About time.</p>
+<p xml:id="subtitle570" begin="23705416666t" end="23728333333t" region="region0" style="style0">Can you read to me now?</p>
+<p xml:id="subtitle571" begin="23729166666t" end="23750416666t" region="region0" style="style0">Oh no. I forgot!</p>
+<p xml:id="subtitle572" begin="23751250000t" end="23799166666t" region="region0" style="style0">Come here. Let me tell you<br/>about <span style="style1">The Adventures of Papa Pipi.</span></p>
+<p xml:id="subtitle573" begin="23845416666t" end="23869583333t" region="region0" style="style0">Dude, you need to be patient.<br/>I'm trying my best!</p>
+<p xml:id="subtitle574" begin="23870416666t" end="23887916666t" region="region0" style="style0">Come on already, Gopal. Come on!</p>
+<p xml:id="subtitle575" begin="23888750000t" end="23916666666t" region="region0" style="style0">Check out!</p>
+<p xml:id="subtitle576" begin="23933333333t" end="23944583333t" region="region0" style="style0">-Huh?<br/>-What?</p>
+<p xml:id="subtitle577" begin="23945416666t" end="23968333333t" region="region0" style="style0">Of course we're not robots!</p>
+<p xml:id="subtitle578" begin="24004583333t" end="24035000000t" region="region0" style="style0">Oh man. Please work…</p>
+<p xml:id="subtitle579" begin="24070416666t" end="24094166666t" region="region0" style="style0">-We did it, Gopal!<br/>-Yes!</p>
+<p xml:id="subtitle580" begin="24095000000t" end="24122500000t" region="region0" style="style0">-It's for free!<br/>-We got the YCore for free, Gopal!</p>
+<p xml:id="subtitle581" begin="24176666666t" end="24206666666t" region="region0" style="style0">Papa, can you help me cook <span style="style1">nasi lemak</span>?</p>
+<p xml:id="subtitle582" begin="24207500000t" end="24231666666t" region="region0" style="style0">Yeah, sure. Coming.</p>
+<p xml:id="subtitle583" begin="24237916666t" end="24273333333t" region="region0" style="style0">Salt is never naughty. However…</p>
+<p xml:id="subtitle584" begin="24274166666t" end="24289166666t" region="region0" style="style0">It always gets pinched.</p>
+<p xml:id="subtitle585" begin="24308333333t" end="24329583333t" region="region0" style="style0">Chilis never pick a fight</p>
+<p xml:id="subtitle586" begin="24330416666t" end="24358333333t" region="region0" style="style0">but always wind up getting crushed.</p>
+<p xml:id="subtitle587" begin="24359166666t" end="24380833333t" region="region0" style="style0">Coconuts may be hardheaded,</p>
+<p xml:id="subtitle588" begin="24381666666t" end="24415000000t" region="region0" style="style0">but they always break in the end.</p>
+<p xml:id="subtitle589" begin="24428333333t" end="24461666666t" region="region0" style="style0">Those are the facts of life and flavors.</p>
+<p xml:id="subtitle590" begin="24462500000t" end="24490416666t" region="region0" style="style0">I didn't ask for a whole monologue.<br/>I'll do it myself.</p>
+<p xml:id="subtitle591" begin="24491250000t" end="24521250000t" region="region0" style="style0">Just go make some tea<br/>and peel half of the eggs, will you?</p>
+<p xml:id="subtitle592" begin="24533333333t" end="24548333333t" region="region0" style="style0">Half of the eggs, huh?</p>
+<p xml:id="subtitle593" begin="24549166666t" end="24565833333t" region="region0" style="style0">Okay, I'm on it!</p>
+<p xml:id="subtitle594" begin="24566666666t" end="24604166666t" region="region0" style="style0">Eggs sit so quietly, but no one ever asks…</p>
+<p xml:id="subtitle595" begin="24605000000t" end="24629583333t" region="region0" style="style0">how they're peeling.</p>
+<p xml:id="subtitle596" begin="24640833333t" end="24653750000t" region="region0" style="style0">Hey, mister?</p>
+<p xml:id="subtitle597" begin="24654583333t" end="24663750000t" region="region0" style="style0">Yeah?</p>
+<p xml:id="subtitle598" begin="24664583333t" end="24684166666t" region="region0" style="style0">I can at least help you with the tea.</p>
+<p xml:id="subtitle599" begin="24685000000t" end="24704166666t" region="region0" style="style0">Can you tell me where the hot water is?</p>
+<p xml:id="subtitle600" begin="24705000000t" end="24728333333t" region="region0" style="style0">Sure. Over there.</p>
+<p xml:id="subtitle601" begin="24799583333t" end="24816666666t" region="region0" style="style0">Hey!</p>
+<p xml:id="subtitle602" begin="24817500000t" end="24833333333t" region="region0" style="style0">Hang on there a second, young man!</p>
+<p xml:id="subtitle603" begin="24834166666t" end="24853333333t" region="region0" style="style0">What are you doing here?</p>
+<p xml:id="subtitle604" begin="24854166666t" end="24875416666t" region="region0" style="style0">Don't tell me you forgot.</p>
+<p xml:id="subtitle605" begin="24876250000t" end="24903750000t" region="region0" style="style0">Pipi invited me yesterday.</p>
+<p xml:id="subtitle606" begin="24953750000t" end="24983750000t" region="region0" style="style0">I can't believe after so long,<br/>we're going on vacation.</p>
+<p xml:id="subtitle607" begin="24984583333t" end="25008333333t" region="region0" style="style0">It's good to have friends<br/>like YonB, right?</p>
+<p xml:id="subtitle608" begin="25009166666t" end="25024166666t" region="region0" style="style0">-It really is, Papa.<br/>-Otoi.</p>
+<p xml:id="subtitle609" begin="25025000000t" end="25054583333t" region="region0" style="style0">How about you join us? You can camp too.</p>
+<p xml:id="subtitle610" begin="25055416666t" end="25071250000t" region="region0" style="style0">Going camping?</p>
+<p xml:id="subtitle611" begin="25090833333t" end="25130833333t" region="region0" style="style0">Okay, sounds fun.<br/>I'm a Boy Scout, you know!</p>
+<p xml:id="subtitle612" begin="25139583333t" end="25170000000t" region="region0" style="style0">Okay, Papa! Let's go!</p>
+<p xml:id="subtitle613" begin="25180833333t" end="25200000000t" region="region0" style="style0">This is bad!</p>
+<p xml:id="subtitle614" begin="25200833333t" end="25222500000t" region="region0" style="style0">I'm really in trouble now!</p>
+<p xml:id="subtitle615" begin="25228750000t" end="25247500000t" region="region0" style="style0">Did you ask your mom for permission?</p>
+<p xml:id="subtitle616" begin="25248333333t" end="25259583333t" region="region0" style="style0">I did.</p>
+<p xml:id="subtitle617" begin="25302916666t" end="25322083333t" region="region0" style="style0">What? My bag!</p>
+<p xml:id="subtitle618" begin="25322916666t" end="25334583333t" region="region0" style="style0">Hey!</p>
+<p xml:id="subtitle619" begin="25345833333t" end="25358333333t" region="region0" style="style0">Wait, come back!</p>
+<p xml:id="subtitle620" begin="25359166666t" end="25371666666t" region="region0" style="style0">Don't go!</p>
+<p xml:id="subtitle621" begin="25402083333t" end="25419583333t" region="region0" style="style0"><span style="style1">THE ADVENTURES OF PAPA PIPI</span></p>
+<p xml:id="subtitle622" begin="25482916666t" end="25501250000t" region="region0" style="style0">That sounds like Pipi!</p>
+<p xml:id="subtitle623" begin="25512500000t" end="25521666666t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle624" begin="25522500000t" end="25545416666t" region="region0" style="style0">You won't believe who I found!</p>
+<p xml:id="subtitle625" begin="25557916666t" end="25582916666t" region="region0" style="style0">Zola, your kid's been kidnapped!</p>
+<p xml:id="subtitle626" begin="25583750000t" end="25603750000t" region="region0" style="style0">What? Kidnapped? Mama--</p>
+<p xml:id="subtitle627" begin="25604583333t" end="25623333333t" region="region0" style="style0">No, wait! Zola!</p>
+<p xml:id="subtitle628" begin="25624166666t" end="25643750000t" region="region0" style="style0">Don't tell Zila.</p>
+<p xml:id="subtitle629" begin="25644583333t" end="25657083333t" region="region0" style="style0">Why not?</p>
+<p xml:id="subtitle630" begin="25663333333t" end="25675000000t" region="region0" style="style0">Come on, get over here!</p>
+<p xml:id="subtitle631" begin="25693750000t" end="25721666666t" region="region0" style="style0">I'm sorry, Zola. This is all my fault.</p>
+<p xml:id="subtitle632" begin="25722500000t" end="25750833333t" region="region0" style="style0">All your fault? What are you saying, YonB?</p>
+<p xml:id="subtitle633" begin="25751666666t" end="25781666666t" region="region0" style="style0">To be honest,<br/>I haven't been totally straight with you.</p>
+<p xml:id="subtitle634" begin="25782500000t" end="25817083333t" region="region0" style="style0">Actually, I brought you here to help me…</p>
+<p xml:id="subtitle635" begin="25817916666t" end="25836666666t" region="region0" style="style0">Help me stop Kachax!</p>
+<p xml:id="subtitle636" begin="25837500000t" end="25853333333t" region="region0" style="style0">Huh? Kachax?</p>
+<p xml:id="subtitle637" begin="25854166666t" end="25881250000t" region="region0" style="style0">What do you mean? Is he here too?</p>
+<p xml:id="subtitle638" begin="25882083333t" end="25911666666t" region="region0" style="style0">Yeah, we actually followed him<br/>into this forest.</p>
+<p xml:id="subtitle639" begin="25912500000t" end="25932916666t" region="region0" style="style0">He's linking up with the aliens in there.</p>
+<p xml:id="subtitle640" begin="25933750000t" end="25967916666t" region="region0" style="style0">We think they're gearing up<br/>for another invasion like before!</p>
+<p xml:id="subtitle641" begin="25976250000t" end="26012083333t" region="region0" style="style0">If I had to guess,<br/>he knows I need your help to do this.</p>
+<p xml:id="subtitle642" begin="26012916666t" end="26043333333t" region="region0" style="style0">That's why he kidnapped Pipi<br/>to use her as a hostage.</p>
+<p xml:id="subtitle643" begin="26044166666t" end="26058750000t" region="region0" style="style0">A hostage?</p>
+<p xml:id="subtitle644" begin="26059583333t" end="26092916666t" region="region0" style="style0">Don't worry, though.<br/>I think I know a way we can rescue Pipi.</p>
+<p xml:id="subtitle645" begin="26093750000t" end="26107083333t" region="region0" style="style0">Follow me to the RV!</p>
+<p xml:id="subtitle646" begin="26113333333t" end="26135000000t" region="region0" style="style0">Huh? Are you done peeling the eggs?</p>
+<p xml:id="subtitle647" begin="26135833333t" end="26161250000t" region="region0" style="style0">Yeah. They're right over there.</p>
+<p xml:id="subtitle648" begin="26186250000t" end="26197916666t" region="region0" style="style0">Don't mind us.</p>
+<p xml:id="subtitle649" begin="26198750000t" end="26222500000t" region="region0" style="style0">I'm just borrowing your husband for a sec.</p>
+<p xml:id="subtitle650" begin="26256250000t" end="26284166666t" region="region0" style="style0">Get in, Zola! Get in quick!</p>
+<p xml:id="subtitle651" begin="26375416666t" end="26391250000t" region="region0" style="style0">This looks like…</p>
+<p xml:id="subtitle652" begin="26392083333t" end="26422500000t" region="region0" style="style0">Yeah, this is the device we used<br/>during the first invasion.</p>
+<p xml:id="subtitle653" begin="26423333333t" end="26449166666t" region="region0" style="style0">The one designed<br/>to capture the Simulation Dome.</p>
+<p xml:id="subtitle654" begin="26450000000t" end="26475000000t" region="region0" style="style0">And it's the same device<br/>that we're gonna use</p>
+<p xml:id="subtitle655" begin="26475833333t" end="26508750000t" region="region0" style="style0">to help you recover all the memories<br/>and skills you've lost.</p>
+<p xml:id="subtitle656" begin="26515000000t" end="26531250000t" region="region0" style="style0">That's something you can do?</p>
+<p xml:id="subtitle657" begin="26532083333t" end="26550416666t" region="region0" style="style0">Yup. The truth is,</p>
+<p xml:id="subtitle658" begin="26551250000t" end="26569583333t" region="region0" style="style0">we're gonna need all of your skills</p>
+<p xml:id="subtitle659" begin="26570416666t" end="26593333333t" region="region0" style="style0">if we're gonna have any chance<br/>at taking down Kachax.</p>
+<p xml:id="subtitle660" begin="26594166666t" end="26609583333t" region="region0" style="style0">But… But how?</p>
+<p xml:id="subtitle661" begin="26610416666t" end="26623333333t" region="region0" style="style0">You'll see!</p>
+<p xml:id="subtitle662" begin="26624166666t" end="26647916666t" region="region0" style="style0">But what about Mama?</p>
+<p xml:id="subtitle663" begin="26657916666t" end="26680833333t" region="region0" style="style0">There's no need to involve Zila.</p>
+<p xml:id="subtitle664" begin="26681666666t" end="26699583333t" region="region0" style="style0">How do you think<br/>she's going to react to hearing</p>
+<p xml:id="subtitle665" begin="26700416666t" end="26723750000t" region="region0" style="style0">that Pipi got kidnapped because of us?</p>
+<p xml:id="subtitle666" begin="26724583333t" end="26745000000t" region="region0" style="style0">She'll flip out!</p>
+<p xml:id="subtitle667" begin="26745833333t" end="26765000000t" region="region0" style="style0">I really didn't think that through.</p>
+<p xml:id="subtitle668" begin="26765833333t" end="26782500000t" region="region0" style="style0">Let's deal with this ourselves.</p>
+<p xml:id="subtitle669" begin="26808333333t" end="26831250000t" region="region0" style="style0">The PAPA Squad is here too!</p>
+<p xml:id="subtitle670" begin="26832083333t" end="26849583333t" region="region0" style="style0">The PAPA Squad?</p>
+<p xml:id="subtitle671" begin="26888750000t" end="26907916666t" region="region0" style="style0">Wow!</p>
+<p xml:id="subtitle672" begin="26945833333t" end="26958333333t" region="region0" style="style0">-P!<br/>-A!</p>
+<p xml:id="subtitle673" begin="26959166666t" end="26975000000t" region="region0" style="style0">-P!<br/>-A!</p>
+<p xml:id="subtitle674" begin="26975833333t" end="26995833333t" region="region0" style="style0">-Team PAPA!<br/>-Team PAPA!</p>
+<p xml:id="subtitle675" begin="26996666666t" end="27021250000t" region="region0" style="style0">-The Protect and Prevent Agency!<br/>-The Protect and Prevent Agency!</p>
+<p xml:id="subtitle676" begin="27022083333t" end="27043333333t" region="region0" style="style0">-Ready for action!<br/>-Ready for action!</p>
+<p xml:id="subtitle677" begin="27065416666t" end="27082916666t" region="region0" style="style0">So cool!</p>
+<p xml:id="subtitle678" begin="27083750000t" end="27110416666t" region="region0" style="style0">Papa, our guests have arrived.</p>
+<p xml:id="subtitle679" begin="27111250000t" end="27135000000t" region="region0" style="style0">So this is the PAPA team, huh?</p>
+<p xml:id="subtitle680" begin="27135833333t" end="27159583333t" region="region0" style="style0">Okay, say cheese!</p>
+<p xml:id="subtitle681" begin="27160416666t" end="27174166666t" region="region0" style="style0">Cheese!</p>
+<p xml:id="subtitle682" begin="27209166666t" end="27232500000t" region="region0" style="style0">Huh? What is all of this?</p>
+<p xml:id="subtitle683" begin="27252083333t" end="27277916666t" region="region0" style="style0">Huh? He only peeled them halfway?</p>
+<p xml:id="subtitle684" begin="27310000000t" end="27342916666t" region="region0" style="style0">Seriously? Papa!</p>
+<p xml:id="subtitle685" begin="27386250000t" end="27401250000t" region="region0" style="style0">Did someone mention my name?</p>
+<p xml:id="subtitle686" begin="27467916666t" end="27507083333t" region="region0" style="style0">Yes. Can I help you with anything, miss?</p>
+<p xml:id="subtitle687" begin="27507916666t" end="27528750000t" region="region0" style="style0">I told you to peel half the eggs,</p>
+<p xml:id="subtitle688" begin="27529583333t" end="27547083333t" region="region0" style="style0">not peel the eggs halfway!</p>
+<p xml:id="subtitle689" begin="27553333333t" end="27567083333t" region="region0" style="style0">No problem!</p>
+<p xml:id="subtitle690" begin="27704166666t" end="27728333333t" region="region0" style="style0">My lady, breakfast is served.</p>
+<p xml:id="subtitle691" begin="27729166666t" end="27749583333t" region="region0" style="style0">Wow.</p>
+<p xml:id="subtitle692" begin="27750416666t" end="27775000000t" region="region0" style="style0">Huh? Where are you going?</p>
+<p xml:id="subtitle693" begin="27775833333t" end="27810000000t" region="region0" style="style0">I'm going with YonB<br/>to look for banana leaves in the forest.</p>
+<p xml:id="subtitle694" begin="27810833333t" end="27829166666t" region="region0" style="style0">It's a Team PAPA op!</p>
+<p xml:id="subtitle695" begin="27835416666t" end="27873750000t" region="region0" style="style0">Nasi lemak is better<br/>with banana leaves, right?</p>
+<p xml:id="subtitle696" begin="27891250000t" end="27902916666t" region="region0" style="style0">Come on, Zola.</p>
+<p xml:id="subtitle697" begin="27903750000t" end="27940000000t" region="region0" style="style0">Our banana leaf mission begins now,<br/>so let's go.</p>
+<p xml:id="subtitle698" begin="27945833333t" end="27957916666t" region="region0" style="style0">You better &quot;be-leaf&quot; it.</p>
+<p xml:id="subtitle699" begin="27973750000t" end="28001666666t" region="region0" style="style0">They're packed for a big expedition.</p>
+<p xml:id="subtitle700" begin="28089583333t" end="28115416666t" region="region0" style="style0">Hey, are you really sure<br/>I've got my skills back?</p>
+<p xml:id="subtitle701" begin="28132083333t" end="28153750000t" region="region0" style="style0">Looks like they're slowly coming back.</p>
+<p xml:id="subtitle702" begin="28154583333t" end="28168333333t" region="region0" style="style0">Just be patient, Zola.</p>
+<p xml:id="subtitle703" begin="28169166666t" end="28197500000t" region="region0" style="style0">It's just…<br/>I don't feel different, you know?</p>
+<p xml:id="subtitle704" begin="28198333333t" end="28230000000t" region="region0" style="style0">-Hey! You call that no different?<br/>-Huh?</p>
+<p xml:id="subtitle705" begin="28339166666t" end="28366250000t" region="region0" style="style0">Now that's the Zola that I used to know!</p>
+<p xml:id="subtitle706" begin="28410416666t" end="28430416666t" region="region0" style="style0">Having skills is kind of hard.</p>
+<p xml:id="subtitle707" begin="28431250000t" end="28444166666t" region="region0" style="style0">I need to catch my breath.</p>
+<p xml:id="subtitle708" begin="28445000000t" end="28463333333t" region="region0" style="style0">Hey, aren't you hot in those helmets?</p>
+<p xml:id="subtitle709" begin="28464166666t" end="28485833333t" region="region0" style="style0">Take them off! Get some air, guys.</p>
+<p xml:id="subtitle710" begin="28486666666t" end="28516250000t" region="region0" style="style0">No way. No can do!</p>
+<p xml:id="subtitle711" begin="28517083333t" end="28542916666t" region="region0" style="style0">Every one of the new<br/>PAPA operatives' identities</p>
+<p xml:id="subtitle712" begin="28543750000t" end="28558750000t" region="region0" style="style0">must be kept a secret!</p>
+<p xml:id="subtitle713" begin="28568333333t" end="28590416666t" region="region0" style="style0">Okay, let's go.</p>
+<p xml:id="subtitle714" begin="28607083333t" end="28623750000t" region="region0" style="style0">We've arrived.</p>
+<p xml:id="subtitle715" begin="28624583333t" end="28670416666t" region="region0" style="style0">There it is, the Simulation Dome!</p>
+<p xml:id="subtitle716" begin="28852916666t" end="28871666666t" region="region0" style="style0">What is this place?</p>
+<p xml:id="subtitle717" begin="28872500000t" end="28897916666t" region="region0" style="style0">Why does everything look so strange?</p>
+<p xml:id="subtitle718" begin="28898750000t" end="28935833333t" region="region0" style="style0">Reality inside this dome<br/>has been transformed into a game world.</p>
+<p xml:id="subtitle719" begin="28936666666t" end="28956666666t" region="region0" style="style0">That's why we call it what we do.</p>
+<p xml:id="subtitle720" begin="28980416666t" end="28998333333t" region="region0" style="style0">So this is a new simulation.</p>
+<p xml:id="subtitle721" begin="29028333333t" end="29069166666t" region="region0" style="style0">Welcome, friends,<br/>to the simulated game world!</p>
+<p xml:id="subtitle722" begin="29070000000t" end="29105833333t" region="region0" style="style0">I'm NPC Tam and I'll be your local guide!</p>
+<p xml:id="subtitle723" begin="29112083333t" end="29127500000t" region="region0" style="style0">So cute.</p>
+<p xml:id="subtitle724" begin="29128333333t" end="29141666666t" region="region0" style="style0">First things first.</p>
+<p xml:id="subtitle725" begin="29142500000t" end="29159166666t" region="region0" style="style0">In here, you have three lives.</p>
+<p xml:id="subtitle726" begin="29160000000t" end="29184166666t" region="region0" style="style0">Hey, why do we need so many lives?</p>
+<p xml:id="subtitle727" begin="29185000000t" end="29212500000t" region="region0" style="style0">This game simulation is dangerous.</p>
+<p xml:id="subtitle728" begin="29213333333t" end="29250000000t" region="region0" style="style0">That's why we'll need all three chances<br/>if we're gonna rescue Pipi.</p>
+<p xml:id="subtitle729" begin="29250833333t" end="29273333333t" region="region0" style="style0">Hey, a beautiful place like this?</p>
+<p xml:id="subtitle730" begin="29274166666t" end="29297916666t" region="region0" style="style0">How can it be dangerous?</p>
+<p xml:id="subtitle731" begin="29306666666t" end="29332500000t" region="region0" style="style0">This place is so dangerous!</p>
+<p xml:id="subtitle732" begin="29373333333t" end="29396250000t" region="region0" style="style0">Why are ducks shooting at us?</p>
+<p xml:id="subtitle733" begin="29428333333t" end="29444166666t" region="region0" style="style0">Use your mask, Zola!</p>
+<p xml:id="subtitle734" begin="29686250000t" end="29717500000t" region="region0" style="style0">Shoot back, Zola!</p>
+<p xml:id="subtitle735" begin="29771666666t" end="29785833333t" region="region0" style="style0">Take this!</p>
+<p xml:id="subtitle736" begin="29829583333t" end="29838333333t" region="region0" style="style0">Hands up!</p>
+<p xml:id="subtitle737" begin="29939166666t" end="29961666666t" region="region0" style="style0">You're just too cute!</p>
+<p xml:id="subtitle738" begin="29962500000t" end="29994583333t" region="region0" style="style0">There's no way<br/>I'd ever shoot a cute duck like you.</p>
+<p xml:id="subtitle739" begin="30000833333t" end="30010416666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle740" begin="30045833333t" end="30067500000t" region="region0" style="style0">I should have seen that coming.</p>
+<p xml:id="subtitle741" begin="30098333333t" end="30119583333t" region="region0" style="style0">Hey! What just happened?</p>
+<p xml:id="subtitle742" begin="30120416666t" end="30133750000t" region="region0" style="style0"><span style="style1">Zola!</span></p>
+<p xml:id="subtitle743" begin="30134583333t" end="30156666666t" region="region0" style="style0">You just lost one of your lives!</p>
+<p xml:id="subtitle744" begin="30157500000t" end="30179583333t" region="region0" style="style0"><span style="style1">Get back here, Zola! Quick!</span></p>
+<p xml:id="subtitle745" begin="30310000000t" end="30332500000t" region="region0" style="style0">This way! Follow me!</p>
+<p xml:id="subtitle746" begin="30340000000t" end="30353333333t" region="region0" style="style0">Go! Follow it!</p>
+<p xml:id="subtitle747" begin="30354166666t" end="30374166666t" region="region0" style="style0">Covering fire!</p>
+<p xml:id="subtitle748" begin="30401250000t" end="30420000000t" region="region0" style="style0">Is Pipi still asleep?</p>
+<p xml:id="subtitle749" begin="30429583333t" end="30459166666t" region="region0" style="style0">Huh? Where's the rice scoop?</p>
+<p xml:id="subtitle750" begin="30466250000t" end="30492500000t" region="region0" style="style0">What? Even the rice cooker's gone.</p>
+<p xml:id="subtitle751" begin="30549583333t" end="30561250000t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle752" begin="30594166666t" end="30630833333t" region="region0" style="style0">Huh? An electric rice cooker?</p>
+<p xml:id="subtitle753" begin="30652500000t" end="30667500000t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle754" begin="30729583333t" end="30772083333t" region="region0" style="style0">Pew!</p>
+<p xml:id="subtitle755" begin="30772916666t" end="30783333333t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle756" begin="30812500000t" end="30844166666t" region="region0" style="style0">Wow!</p>
+<p xml:id="subtitle757" begin="30963750000t" end="30975416666t" region="region0" style="style0">What is this place?</p>
+<p xml:id="subtitle758" begin="30976250000t" end="30993333333t" region="region0" style="style0">Jump down!</p>
+<p xml:id="subtitle759" begin="31121666666t" end="31143333333t" region="region0" style="style0">Okay! I hope I've been helpful.</p>
+<p xml:id="subtitle760" begin="31144166666t" end="31180000000t" region="region0" style="style0">With this, your NPC Tam bids you farewell!</p>
+<p xml:id="subtitle761" begin="31187916666t" end="31222916666t" region="region0" style="style0">You know, you remind me<br/>of the ugly duckling.</p>
+<p xml:id="subtitle762" begin="31223750000t" end="31252500000t" region="region0" style="style0">I guess my mom was right after all.</p>
+<p xml:id="subtitle763" begin="31253333333t" end="31283333333t" region="region0" style="style0">I'm only beautiful on the inside.</p>
+<p xml:id="subtitle764" begin="31304166666t" end="31347500000t" region="region0" style="style0">Good luck getting to the next level!</p>
+<p xml:id="subtitle765" begin="31348333333t" end="31356666666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle766" begin="31357500000t" end="31390000000t" region="region0" style="style0">If that was the ugly duckling,<br/>that means those logs must be…</p>
+<p xml:id="subtitle767" begin="31390833333t" end="31406666666t" region="region0" style="style0">Hey, let's cross on these logs!</p>
+<p xml:id="subtitle768" begin="31407500000t" end="31426666666t" region="region0" style="style0">Hey! Hold on!</p>
+<p xml:id="subtitle769" begin="31461666666t" end="31483750000t" region="region0" style="style0">Hey! Wait, Zola!</p>
+<p xml:id="subtitle770" begin="31523333333t" end="31551666666t" region="region0" style="style0">Come back, Zola! Your life is in danger!</p>
+<p xml:id="subtitle771" begin="31597500000t" end="31610000000t" region="region0" style="style0">Zola!</p>
+<p xml:id="subtitle772" begin="31622916666t" end="31633333333t" region="region0" style="style0">What is that?</p>
+<p xml:id="subtitle773" begin="31634166666t" end="31652916666t" region="region0" style="style0">It's a crocodile!</p>
+<p xml:id="subtitle774" begin="31855833333t" end="31872500000t" region="region0" style="style0">Hello there.</p>
+<p xml:id="subtitle775" begin="31882916666t" end="31896250000t" region="region0" style="style0">Wait, stop!</p>
+<p xml:id="subtitle776" begin="31897083333t" end="31906666666t" region="region0" style="style0">I'm here…</p>
+<p xml:id="subtitle777" begin="31907500000t" end="31925833333t" region="region0" style="style0">on orders of the king!</p>
+<p xml:id="subtitle778" begin="31988750000t" end="32005000000t" region="region0" style="style0">Is that right?</p>
+<p xml:id="subtitle779" begin="32005833333t" end="32039166666t" region="region0" style="style0">Yeah, it is! I'm here to conduct a census.</p>
+<p xml:id="subtitle780" begin="32040000000t" end="32067916666t" region="region0" style="style0">The king wants a headcount for the feast.</p>
+<p xml:id="subtitle781" begin="32068750000t" end="32087916666t" region="region0" style="style0">-A feast?<br/>-Yummy!</p>
+<p xml:id="subtitle782" begin="32088750000t" end="32111250000t" region="region0" style="style0">When? I'm starving over here.</p>
+<p xml:id="subtitle783" begin="32112083333t" end="32133333333t" region="region0" style="style0">Oh. A feast, you say?</p>
+<p xml:id="subtitle784" begin="32134166666t" end="32161250000t" region="region0" style="style0">You should've said that earlier!</p>
+<p xml:id="subtitle785" begin="32162083333t" end="32180000000t" region="region0" style="style0">So a census, eh?</p>
+<p xml:id="subtitle786" begin="32180833333t" end="32196250000t" region="region0" style="style0">Hurry up. The king wants a headcount!</p>
+<p xml:id="subtitle787" begin="32197083333t" end="32216666666t" region="region0" style="style0">Come! Form a straight line!</p>
+<p xml:id="subtitle788" begin="32235416666t" end="32257916666t" region="region0" style="style0">Hey, who are you anyway?</p>
+<p xml:id="subtitle789" begin="32265833333t" end="32299583333t" region="region0" style="style0">Why, I'm the VIC of this watery paradise!</p>
+<p xml:id="subtitle790" begin="32310000000t" end="32327916666t" region="region0" style="style0">Huh? VIC?</p>
+<p xml:id="subtitle791" begin="32328750000t" end="32341666666t" region="region0" style="style0">Yes.</p>
+<p xml:id="subtitle792" begin="32342500000t" end="32367500000t" region="region0" style="style0">Very Important Croc!</p>
+<p xml:id="subtitle793" begin="32368333333t" end="32406250000t" region="region0" style="style0">Head honcho. The top croc of this river.</p>
+<p xml:id="subtitle794" begin="32455416666t" end="32480416666t" region="region0" style="style0">One, two, three, crocs.</p>
+<p xml:id="subtitle795" begin="32481250000t" end="32510416666t" region="region0" style="style0">Boy or girl, you all get a knock!</p>
+<p xml:id="subtitle796" begin="32511250000t" end="32528333333t" region="region0" style="style0">Hey, that hurts!</p>
+<p xml:id="subtitle797" begin="32556250000t" end="32565000000t" region="region0" style="style0">Wow.</p>
+<p xml:id="subtitle798" begin="32565833333t" end="32586666666t" region="region0" style="style0">Hey, how'd you know about them anyway?</p>
+<p xml:id="subtitle799" begin="32587500000t" end="32618750000t" region="region0" style="style0">Hey, this is from a popular kids' story!</p>
+<p xml:id="subtitle800" begin="32619583333t" end="32646250000t" region="region0" style="style0">It's all here<br/>in <span style="style1">The Adventures of Papa Pipi!</span></p>
+<p xml:id="subtitle801" begin="32647083333t" end="32671250000t" region="region0" style="style0">Of course I know it.</p>
+<p xml:id="subtitle802" begin="32672083333t" end="32685833333t" region="region0" style="style0">Good thing we brought him.</p>
+<p xml:id="subtitle803" begin="32686666666t" end="32697500000t" region="region0" style="style0">Wait!</p>
+<p xml:id="subtitle804" begin="32711250000t" end="32732916666t" region="region0" style="style0">Come here! Look at this!</p>
+<p xml:id="subtitle805" begin="32761250000t" end="32786250000t" region="region0" style="style0">Those are Pipi's shoe prints!</p>
+<p xml:id="subtitle806" begin="32787083333t" end="32795416666t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle807" begin="32802916666t" end="32837083333t" region="region0" style="style0">Hey! Wait up, Zola!</p>
+<p xml:id="subtitle808" begin="32897500000t" end="32911250000t" region="region0" style="style0">Hey, is that…</p>
+<p xml:id="subtitle809" begin="32912083333t" end="32937083333t" region="region0" style="style0">Is that where Kachax is hiding?</p>
+<p xml:id="subtitle810" begin="32937916666t" end="32946250000t" region="region0" style="style0">Yeah.</p>
+<p xml:id="subtitle811" begin="32947083333t" end="32964166666t" region="region0" style="style0">He's been hiding here for years,</p>
+<p xml:id="subtitle812" begin="32965000000t" end="32989166666t" region="region0" style="style0">biding us time until the next invasion,</p>
+<p xml:id="subtitle813" begin="32990000000t" end="33002916666t" region="region0" style="style0">until now.</p>
+<p xml:id="subtitle814" begin="33017500000t" end="33036666666t" region="region0" style="style0">Keep your eyes peeled.</p>
+<p xml:id="subtitle815" begin="33071250000t" end="33089583333t" region="region0" style="style0">Huh? Was that a booby trap?</p>
+<p xml:id="subtitle816" begin="33090416666t" end="33108750000t" region="region0" style="style0">Oh no!</p>
+<p xml:id="subtitle817" begin="33109583333t" end="33134166666t" region="region0" style="style0">He lost all three of his lives.</p>
+<p xml:id="subtitle818" begin="33135000000t" end="33150833333t" region="region0" style="style0">Zola, you'd better use your PAPA mask</p>
+<p xml:id="subtitle819" begin="33151666666t" end="33184583333t" region="region0" style="style0">to look for more booby traps<br/>that might be along the path.</p>
+<p xml:id="subtitle820" begin="33236666666t" end="33259583333t" region="region0" style="style0">Huh? Another booby trap!</p>
+<p xml:id="subtitle821" begin="33260416666t" end="33277916666t" region="region0" style="style0">Please be careful, mister!</p>
+<p xml:id="subtitle822" begin="33278750000t" end="33295000000t" region="region0" style="style0">Huh? Otoi?</p>
+<p xml:id="subtitle823" begin="33295833333t" end="33322500000t" region="region0" style="style0">Watch out! There are booby traps out here!</p>
+<p xml:id="subtitle824" begin="33323333333t" end="33342500000t" region="region0" style="style0">Hey! Don't step there!</p>
+<p xml:id="subtitle825" begin="33419583333t" end="33433750000t" region="region0" style="style0">I told you, didn't I?</p>
+<p xml:id="subtitle826" begin="33434583333t" end="33455000000t" region="region0" style="style0">You have to be more careful.</p>
+<p xml:id="subtitle827" begin="33463750000t" end="33477500000t" region="region0" style="style0">Hey, you're telling me.</p>
+<p xml:id="subtitle828" begin="33497083333t" end="33516250000t" region="region0" style="style0">You! Get him down quickly!</p>
+<p xml:id="subtitle829" begin="33517083333t" end="33525416666t" region="region0" style="style0">On it!</p>
+<p xml:id="subtitle830" begin="33575000000t" end="33592916666t" region="region0" style="style0">Take cover!</p>
+<p xml:id="subtitle831" begin="33609166666t" end="33627083333t" region="region0" style="style0">How dare you come back here?</p>
+<p xml:id="subtitle832" begin="33705833333t" end="33722500000t" region="region0" style="style0">Hey! Behind you, YonB!</p>
+<p xml:id="subtitle833" begin="33739583333t" end="33747916666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle834" begin="33789166666t" end="33821250000t" region="region0" style="style0">Hey, someone! Get me down already!</p>
+<p xml:id="subtitle835" begin="33822083333t" end="33833750000t" region="region0" style="style0">Don't worry!</p>
+<p xml:id="subtitle836" begin="33834583333t" end="33854583333t" region="region0" style="style0">I'll rescue you, mister!</p>
+<p xml:id="subtitle837" begin="33855416666t" end="33878333333t" region="region0" style="style0">I'm a Boy Scout after all.</p>
+<p xml:id="subtitle838" begin="33966250000t" end="33990000000t" region="region0" style="style0">Where is it?</p>
+<p xml:id="subtitle839" begin="34029583333t" end="34049166666t" region="region0" style="style0">Huh? Uncle YonB?</p>
+<p xml:id="subtitle840" begin="34070000000t" end="34081250000t" region="region0" style="style0">Come with me!</p>
+<p xml:id="subtitle841" begin="34082083333t" end="34092916666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle842" begin="34140000000t" end="34174583333t" region="region0" style="style0">This is finally the day you die, YonB!</p>
+<p xml:id="subtitle843" begin="34182500000t" end="34202083333t" region="region0" style="style0">Stop right there, Kachax!</p>
+<p xml:id="subtitle844" begin="34228750000t" end="34240833333t" region="region0" style="style0">YonB!</p>
+<p xml:id="subtitle845" begin="34241666666t" end="34262500000t" region="region0" style="style0">-Find Pipi quickly!<br/>-Okay!</p>
+<p xml:id="subtitle846" begin="34274583333t" end="34292916666t" region="region0" style="style0">Don't get in my way, Zola!</p>
+<p xml:id="subtitle847" begin="34304583333t" end="34320000000t" region="region0" style="style0">Not so fast!</p>
+<p xml:id="subtitle848" begin="34320833333t" end="34342500000t" region="region0" style="style0">Where's Pipi?</p>
+<p xml:id="subtitle849" begin="34343333333t" end="34357500000t" region="region0" style="style0">Why, you!</p>
+<p xml:id="subtitle850" begin="34427500000t" end="34445000000t" region="region0" style="style0">Get down! Down!</p>
+<p xml:id="subtitle851" begin="34482500000t" end="34499166666t" region="region0" style="style0">Uncle YonB!</p>
+<p xml:id="subtitle852" begin="34539583333t" end="34555416666t" region="region0" style="style0">Enough, Zola!</p>
+<p xml:id="subtitle853" begin="34572083333t" end="34582083333t" region="region0" style="style0">Come at me.</p>
+<p xml:id="subtitle854" begin="34682083333t" end="34691666666t" region="region0" style="style0">Let go of me!</p>
+<p xml:id="subtitle855" begin="34724166666t" end="34737083333t" region="region0" style="style0">-Take this!<br/>-Ow!</p>
+<p xml:id="subtitle856" begin="34862083333t" end="34876666666t" region="region0" style="style0">Get out of the way!</p>
+<p xml:id="subtitle857" begin="35000833333t" end="35023750000t" region="region0" style="style0">Boss! Have you located<br/>the Power Sphera yet?</p>
+<p xml:id="subtitle858" begin="35024583333t" end="35048750000t" region="region0" style="style0">We need to activate the Simultrap now!</p>
+<p xml:id="subtitle859" begin="35049583333t" end="35067916666t" region="region0" style="style0">Huh? Wait! Not yet, YonB!</p>
+<p xml:id="subtitle860" begin="35068750000t" end="35091666666t" region="region0" style="style0">Zila and I are still trapped in here!</p>
+<p xml:id="subtitle861" begin="35135416666t" end="35161250000t" region="region0" style="style0">Get your hands off of me!</p>
+<p xml:id="subtitle862" begin="35178750000t" end="35194166666t" region="region0" style="style0">You traitor!</p>
+<p xml:id="subtitle863" begin="35218333333t" end="35238750000t" region="region0" style="style0">Stop it, Zola! You don't understand!</p>
+<p xml:id="subtitle864" begin="35279583333t" end="35296666666t" region="region0" style="style0">What don't I understand?</p>
+<p xml:id="subtitle865" begin="35417083333t" end="35433333333t" region="region0" style="style0">Now shut up and stay down.</p>
+<p xml:id="subtitle866" begin="35450833333t" end="35482083333t" region="region0" style="style0">I could shut up, but I'll never stay down!</p>
+<p xml:id="subtitle867" begin="35567500000t" end="35604166666t" region="region0" style="style0">Crash Down incoming!</p>
+<p xml:id="subtitle868" begin="35664583333t" end="35681250000t" region="region0" style="style0">That hurt…</p>
+<p xml:id="subtitle869" begin="35695833333t" end="35706250000t" region="region0" style="style0">Where's Pipi?</p>
+<p xml:id="subtitle870" begin="35707083333t" end="35740000000t" region="region0" style="style0">Wait, Papa!</p>
+<p xml:id="subtitle871" begin="35772083333t" end="35788333333t" region="region0" style="style0">Don't mind me.</p>
+<p xml:id="subtitle872" begin="35789166666t" end="35807500000t" region="region0" style="style0">Beat him up some more!</p>
+<p xml:id="subtitle873" begin="35819166666t" end="35829166666t" region="region0" style="style0">Pipi?</p>
+<p xml:id="subtitle874" begin="35830000000t" end="35850000000t" region="region0" style="style0">Let us go!</p>
+<p xml:id="subtitle875" begin="35862916666t" end="35880416666t" region="region0" style="style0">What is all this?</p>
+<p xml:id="subtitle876" begin="35881250000t" end="35900000000t" region="region0" style="style0">I followed Cimu, but then…</p>
+<p xml:id="subtitle877" begin="35900833333t" end="35922083333t" region="region0" style="style0">Uncle YonB kidnapped us!</p>
+<p xml:id="subtitle878" begin="35922916666t" end="35953750000t" region="region0" style="style0">Please forgive me, Zola.</p>
+<p xml:id="subtitle879" begin="35954583333t" end="35986250000t" region="region0" style="style0">Huh? Forgive you? For what?</p>
+<p xml:id="subtitle880" begin="36045416666t" end="36059166666t" region="region0" style="style0">Here, YonB!</p>
+<p xml:id="subtitle881" begin="36060000000t" end="36075833333t" region="region0" style="style0">Get ready to capture the Simulation Dome!</p>
+<p xml:id="subtitle882" begin="36076666666t" end="36089166666t" region="region0" style="style0">Yes, Boss!</p>
+<p xml:id="subtitle883" begin="36097500000t" end="36113333333t" region="region0" style="style0">Help!</p>
+<p xml:id="subtitle884" begin="36120833333t" end="36137916666t" region="region0" style="style0">He's useless!</p>
+<p xml:id="subtitle885" begin="36138750000t" end="36165416666t" region="region0" style="style0">I'll go get Zola and Zila<br/>while you stay and… Huh?</p>
+<p xml:id="subtitle886" begin="36166250000t" end="36200833333t" region="region0" style="style0">Simultrap, activated!</p>
+<p xml:id="subtitle887" begin="36208333333t" end="36217916666t" region="region0" style="style0">What the…</p>
+<p xml:id="subtitle888" begin="36218750000t" end="36229166666t" region="region0" style="style0">What's going on?</p>
+<p xml:id="subtitle889" begin="36336666666t" end="36357500000t" region="region0" style="style0">We're both still trapped inside!</p>
+<p xml:id="subtitle890" begin="36377083333t" end="36393333333t" region="region0" style="style0">Hey, what are you…</p>
+<p xml:id="subtitle891" begin="36394166666t" end="36408333333t" region="region0" style="style0">Why didn't you wait for them?</p>
+<p xml:id="subtitle892" begin="36428750000t" end="36461666666t" region="region0" style="style0">Why wait when I can just capture them<br/>in the simulation?</p>
+<p xml:id="subtitle893" begin="36517083333t" end="36543333333t" region="region0" style="style0"><span style="style1">YonB is working with the aliens?</span></p>
+<p xml:id="subtitle894" begin="36702916666t" end="36723333333t" region="region0" style="style0">How could you, YonB? Why?</p>
+<p xml:id="subtitle895" begin="36724166666t" end="36760416666t" region="region0" style="style0">There's no way that<br/>we can ever beat the aliens, Kachax.</p>
+<p xml:id="subtitle896" begin="36761250000t" end="36792916666t" region="region0" style="style0">So we might as well join up with them!</p>
+<p xml:id="subtitle897" begin="36802916666t" end="36821666666t" region="region0" style="style0">You betrayed us!</p>
+<p xml:id="subtitle898" begin="36822500000t" end="36838750000t" region="region0" style="style0">You traitor!</p>
+<p xml:id="subtitle899" begin="36925000000t" end="36950000000t" region="region0" style="style0">Hey, don't let him get away!</p>
+<p xml:id="subtitle900" begin="37012083333t" end="37044583333t" region="region0" style="style0">You have to forgive me, Zola.</p>
+<p xml:id="subtitle901" begin="37045416666t" end="37067500000t" region="region0" style="style0">I failed to save you and Zila.</p>
+<p xml:id="subtitle902" begin="37068333333t" end="37080833333t" region="region0" style="style0">You…</p>
+<p xml:id="subtitle903" begin="37081666666t" end="37107083333t" region="region0" style="style0">You're the one who stopped<br/>the last invasion, aren't you?</p>
+<p xml:id="subtitle904" begin="37107916666t" end="37129583333t" region="region0" style="style0">Yes, but after that,</p>
+<p xml:id="subtitle905" begin="37130416666t" end="37162083333t" region="region0" style="style0">I had to get myself far away from him!</p>
+<p xml:id="subtitle906" begin="37162916666t" end="37184583333t" region="region0" style="style0">I've gotta hand it to you, Zola.</p>
+<p xml:id="subtitle907" begin="37185416666t" end="37194583333t" region="region0" style="style0">Without your help,</p>
+<p xml:id="subtitle908" begin="37195416666t" end="37227500000t" region="region0" style="style0">we could never have flushed Kachax<br/>out of his rathole</p>
+<p xml:id="subtitle909" begin="37228333333t" end="37248333333t" region="region0" style="style0">and caught him like this.</p>
+<p xml:id="subtitle910" begin="37249166666t" end="37269166666t" region="region0" style="style0">So then, this whole time…</p>
+<p xml:id="subtitle911" begin="37270000000t" end="37290000000t" region="region0" style="style0">you've just been using me?</p>
+<p xml:id="subtitle912" begin="37296250000t" end="37307083333t" region="region0" style="style0">Yeah.</p>
+<p xml:id="subtitle913" begin="37312916666t" end="37325833333t" region="region0" style="style0">WARNI KINDERGARTEN</p>
+<p xml:id="subtitle914" begin="37412083333t" end="37439583333t" region="region0" style="style0">Hi, Operative Zola!</p>
+<p xml:id="subtitle915" begin="37449583333t" end="37466666666t" region="region0" style="style0">Do you remember me?</p>
+<p xml:id="subtitle916" begin="37467500000t" end="37491666666t" region="region0" style="style0">Huh? So it's you!</p>
+<p xml:id="subtitle917" begin="37507500000t" end="37521666666t" region="region0" style="style0">Let Pipi go!</p>
+<p xml:id="subtitle918" begin="37522500000t" end="37540000000t" region="region0" style="style0">Let my daughter go!</p>
+<p xml:id="subtitle919" begin="37586666666t" end="37595833333t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle920" begin="37596666666t" end="37628750000t" region="region0" style="style0">Why are you doing that to my Papa?</p>
+<p xml:id="subtitle921" begin="37629583333t" end="37671250000t" region="region0" style="style0">Wake up, Papa! Wake up!</p>
+<p xml:id="subtitle922" begin="37783750000t" end="37805416666t" region="region0" style="style0">Beam us up!</p>
+<p xml:id="subtitle923" begin="37864583333t" end="37880416666t" region="region0" style="style0">Help, Papa!</p>
+<p xml:id="subtitle924" begin="37881250000t" end="37910833333t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle925" begin="37911666666t" end="37959166666t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle926" begin="38106666666t" end="38124166666t" region="region0" style="style0">Hey, stop! Wait!</p>
+<p xml:id="subtitle927" begin="38125000000t" end="38168333333t" region="region0" style="style0">Give me back my daughter!</p>
+<p xml:id="subtitle928" begin="38244166666t" end="38273333333t" region="region0" style="style0">Here. Throw her into that holding cell.</p>
+<p xml:id="subtitle929" begin="38274166666t" end="38302083333t" region="region0" style="style0">Put one of the masks on her. Then…</p>
+<p xml:id="subtitle930" begin="38302916666t" end="38333333333t" region="region0" style="style0">Prepare the Power Sphera Cimubot!</p>
+<p xml:id="subtitle931" begin="38389583333t" end="38404583333t" region="region0" style="style0">Let me go!</p>
+<p xml:id="subtitle932" begin="38427083333t" end="38445000000t" region="region0" style="style0">Let me go!</p>
+<p xml:id="subtitle933" begin="38459583333t" end="38480416666t" region="region0" style="style0">Which way now?</p>
+<p xml:id="subtitle934" begin="38481250000t" end="38502916666t" region="region0" style="style0">Oh! Maybe that way?</p>
+<p xml:id="subtitle935" begin="38580000000t" end="38594166666t" region="region0" style="style0"><span style="style1">THE ADVENTURES OF PAPA PIPI</span></p>
+<p xml:id="subtitle936" begin="38623333333t" end="38634166666t" region="region0" style="style0">Mama!</p>
+<p xml:id="subtitle937" begin="38635000000t" end="38652916666t" region="region0" style="style0">Do you like how I colored this?</p>
+<p xml:id="subtitle938" begin="38653750000t" end="38676666666t" region="region0" style="style0">Wow! It's so pretty.</p>
+<p xml:id="subtitle939" begin="38677500000t" end="38701666666t" region="region0" style="style0">The colors are very nice, Pipi.</p>
+<p xml:id="subtitle940" begin="38708750000t" end="38737083333t" region="region0" style="style0">Papa's storytelling, written by Mama,</p>
+<p xml:id="subtitle941" begin="38737916666t" end="38754166666t" region="region0" style="style0">drawn by me!</p>
+<p xml:id="subtitle942" begin="38773750000t" end="38800416666t" region="region0" style="style0"><span style="style1">THE ADVENTURES OF PAPA PIPI,</span><br/><span style="style1">THE UGLY PAPA DUCK</span></p>
+<p xml:id="subtitle943" begin="38801250000t" end="38827083333t" region="region0" style="style0">Pipi loved this book so much.</p>
+<p xml:id="subtitle944" begin="38836666666t" end="38856666666t" region="region0" style="style0">She just wanted to help out our family.</p>
+<p xml:id="subtitle945" begin="38862916666t" end="38888333333t" region="region0" style="style0">This… This is all my fault.</p>
+<p xml:id="subtitle946" begin="38889166666t" end="38915416666t" region="region0" style="style0">If I hadn't been so trusting of YonB,<br/>this wouldn't have happened.</p>
+<p xml:id="subtitle947" begin="38916250000t" end="38942083333t" region="region0" style="style0">How could I have been so naive?</p>
+<p xml:id="subtitle948" begin="38942916666t" end="38978333333t" region="region0" style="style0">I think he was planning to use you<br/>from the start, Zola.</p>
+<p xml:id="subtitle949" begin="38979166666t" end="38993333333t" region="region0" style="style0">It was my fault too.</p>
+<p xml:id="subtitle950" begin="38994166666t" end="39021666666t" region="region0" style="style0">I should've warned you<br/>when I had the chance.</p>
+<p xml:id="subtitle951" begin="39022500000t" end="39045000000t" region="region0" style="style0">Huh? You could have warned me earlier?</p>
+<p xml:id="subtitle952" begin="39045833333t" end="39065416666t" region="region0" style="style0">Yes, I've known for a long time</p>
+<p xml:id="subtitle953" begin="39066250000t" end="39102500000t" region="region0" style="style0">that you and Zila had managed<br/>to escape the simulation.</p>
+<p xml:id="subtitle954" begin="39103333333t" end="39129166666t" region="region0" style="style0"><span style="style1">But every time I wanted to tell you,</span></p>
+<p xml:id="subtitle955" begin="39130000000t" end="39156250000t" region="region0" style="style0"><span style="style1">I couldn't bring myself to do it.</span></p>
+<p xml:id="subtitle956" begin="39183333333t" end="39200416666t" region="region0" style="style0"><span style="style1">Why didn't you tell me the truth?</span></p>
+<p xml:id="subtitle957" begin="39209583333t" end="39226666666t" region="region0" style="style0">The truth is…</p>
+<p xml:id="subtitle958" begin="39227500000t" end="39259166666t" region="region0" style="style0">You and Zila have<br/>a perfect family together, Zola.</p>
+<p xml:id="subtitle959" begin="39260000000t" end="39283333333t" region="region0" style="style0">You've built a good life for her and Pipi.</p>
+<p xml:id="subtitle960" begin="39284166666t" end="39317500000t" region="region0" style="style0">The truth would have only<br/>complicated things for you guys.</p>
+<p xml:id="subtitle961" begin="39337916666t" end="39361666666t" region="region0" style="style0">Huh? Hey! Who's that?</p>
+<p xml:id="subtitle962" begin="39381250000t" end="39400000000t" region="region0" style="style0">Watch out!</p>
+<p xml:id="subtitle963" begin="39462500000t" end="39484583333t" region="region0" style="style0">Okay, here we are.</p>
+<p xml:id="subtitle964" begin="39485416666t" end="39502083333t" region="region0" style="style0">They're over there. Bye!</p>
+<p xml:id="subtitle965" begin="39608750000t" end="39621666666t" region="region0" style="style0">Oh my gosh!</p>
+<p xml:id="subtitle966" begin="39622500000t" end="39653750000t" region="region0" style="style0">Mama got her memories back?</p>
+<p xml:id="subtitle967" begin="39760000000t" end="39780416666t" region="region0" style="style0">Run!</p>
+<p xml:id="subtitle968" begin="39801250000t" end="39828750000t" region="region0" style="style0">Just wanna say I wish you all the best</p>
+<p xml:id="subtitle969" begin="39829583333t" end="39847916666t" region="region0" style="style0">in the next level.</p>
+<p xml:id="subtitle970" begin="39870416666t" end="39882916666t" region="region0" style="style0">Let's bail!</p>
+<p xml:id="subtitle971" begin="39883750000t" end="39894166666t" region="region0" style="style0">What happened here?</p>
+<p xml:id="subtitle972" begin="39912083333t" end="39940000000t" region="region0" style="style0">Where is Pipi?</p>
+<p xml:id="subtitle973" begin="39947500000t" end="39961666666t" region="region0" style="style0">Get inside!</p>
+<p xml:id="subtitle974" begin="39991666666t" end="40010000000t" region="region0" style="style0">You just wait and see.</p>
+<p xml:id="subtitle975" begin="40010833333t" end="40032500000t" region="region0" style="style0">My Papa will find me!</p>
+<p xml:id="subtitle976" begin="40033333333t" end="40067500000t" region="region0" style="style0">Huh? Papa?</p>
+<p xml:id="subtitle977" begin="40146250000t" end="40171666666t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle978" begin="40191666666t" end="40207083333t" region="region0" style="style0">At last,</p>
+<p xml:id="subtitle979" begin="40207916666t" end="40247916666t" region="region0" style="style0">I have the last Simulation Power Sphera<br/>I needed.</p>
+<p xml:id="subtitle980" begin="40248750000t" end="40288333333t" region="region0" style="style0">Now we can continue the invasion<br/>of the planet Earth.</p>
+<p xml:id="subtitle981" begin="40329166666t" end="40345416666t" region="region0" style="style0">No, I don't wanna do it!</p>
+<p xml:id="subtitle982" begin="40351666666t" end="40364166666t" region="region0" style="style0">You tricked me.</p>
+<p xml:id="subtitle983" begin="40365000000t" end="40377083333t" region="region0" style="style0">You used Cimu!</p>
+<p xml:id="subtitle984" begin="40377916666t" end="40397500000t" region="region0" style="style0">Let go!</p>
+<p xml:id="subtitle985" begin="40398333333t" end="40427083333t" region="region0" style="style0">Just shut up, will you?</p>
+<p xml:id="subtitle986" begin="40554166666t" end="40575416666t" region="region0" style="style0">I wonder how my poor daughter<br/>is doing right now.</p>
+<p xml:id="subtitle987" begin="40576250000t" end="40590416666t" region="region0" style="style0">Stop crying!</p>
+<p xml:id="subtitle988" begin="40591250000t" end="40617083333t" region="region0" style="style0">Your tears are not gonna<br/>help us save Pipi!</p>
+<p xml:id="subtitle989" begin="40617916666t" end="40649166666t" region="region0" style="style0">Besides, you should've told me<br/>the moment something went wrong!</p>
+<p xml:id="subtitle990" begin="40650000000t" end="40684166666t" region="region0" style="style0">-But you didn't. You went off on your own!<br/>-I'm so glad that's not me in there.</p>
+<p xml:id="subtitle991" begin="40685000000t" end="40711250000t" region="region0" style="style0">We don't have time for a pity party.</p>
+<p xml:id="subtitle992" begin="40712083333t" end="40742083333t" region="region0" style="style0">We… We have to rescue our daughter.</p>
+<p xml:id="subtitle993" begin="40785000000t" end="40813333333t" region="region0" style="style0">I've gathered all the intel<br/>I could find on the bus.</p>
+<p xml:id="subtitle994" begin="40814166666t" end="40825416666t" region="region0" style="style0">With this information,</p>
+<p xml:id="subtitle995" begin="40826250000t" end="40845416666t" region="region0" style="style0">we can track YonB down.</p>
+<p xml:id="subtitle996" begin="40856666666t" end="40874583333t" region="region0" style="style0">Huh? That's YonB?</p>
+<p xml:id="subtitle997" begin="40875416666t" end="40890833333t" region="region0" style="style0">The CEO of YCore?</p>
+<p xml:id="subtitle998" begin="40903750000t" end="40916250000t" region="region0" style="style0">Yes.</p>
+<p xml:id="subtitle999" begin="40925833333t" end="40953750000t" region="region0" style="style0">He claims he invented<br/>the first video game,</p>
+<p xml:id="subtitle1000" begin="40960416666t" end="40985416666t" region="region0" style="style0">but he was actually<br/>using alien technology.</p>
+<p xml:id="subtitle1001" begin="41004583333t" end="41037916666t" region="region0" style="style0">Now he's kidnapped Cimubot<br/>and the other Power Spheras.</p>
+<p xml:id="subtitle1002" begin="41038750000t" end="41059583333t" region="region0" style="style0">He and the aliens must be gearing up</p>
+<p xml:id="subtitle1003" begin="41060416666t" end="41085833333t" region="region0" style="style0">for another mass invasion on our planet.</p>
+<p xml:id="subtitle1004" begin="41105000000t" end="41146250000t" region="region0" style="style0">I'm sure their plan has something to do<br/>with this new device they just released.</p>
+<p xml:id="subtitle1005" begin="41147083333t" end="41156666666t" region="region0" style="style0">Aha, look!</p>
+<p xml:id="subtitle1006" begin="41157500000t" end="41187916666t" region="region0" style="style0">The big YCore launch event<br/>is tonight at Bintang Hill.</p>
+<p xml:id="subtitle1007" begin="41226250000t" end="41239583333t" region="region0" style="style0">We have the Simultrap.</p>
+<p xml:id="subtitle1008" begin="41240416666t" end="41276666666t" region="region0" style="style0">We still have a chance to rescue Pipi<br/>and stop the alien invasion.</p>
+<p xml:id="subtitle1009" begin="41329583333t" end="41358750000t" region="region0" style="style0">That's true,<br/>but can we make it there in time?</p>
+<p xml:id="subtitle1010" begin="41359583333t" end="41379583333t" region="region0" style="style0">Hey, have a little faith!</p>
+<p xml:id="subtitle1011" begin="41424583333t" end="41459583333t" region="region0" style="style0">Activate Heli Papa Mode!</p>
+<p xml:id="subtitle1012" begin="41665416666t" end="41694583333t" region="region0" style="style0">Team PAPA, assemble!</p>
+<p xml:id="subtitle1013" begin="41740000000t" end="41750416666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1014" begin="41777083333t" end="41792916666t" region="region0" style="style0">Hey, do you remember?</p>
+<p xml:id="subtitle1015" begin="41793750000t" end="41823333333t" region="region0" style="style0">It was on this bus<br/>that you first confessed your love.</p>
+<p xml:id="subtitle1016" begin="41824166666t" end="41840833333t" region="region0" style="style0">Okay. Check.</p>
+<p xml:id="subtitle1017" begin="41841666666t" end="41856666666t" region="region0" style="style0">Put your seat belts on.</p>
+<p xml:id="subtitle1018" begin="41857500000t" end="41876666666t" region="region0" style="style0">Safety first.</p>
+<p xml:id="subtitle1019" begin="41877500000t" end="41914583333t" region="region0" style="style0">So I'd like to tell you something first<br/>if it's all right.</p>
+<p xml:id="subtitle1020" begin="41915416666t" end="41941250000t" region="region0" style="style0">Did I… Did I do something wrong, Ms. Zila?</p>
+<p xml:id="subtitle1021" begin="41942083333t" end="41961666666t" region="region0" style="style0">No, not at all.</p>
+<p xml:id="subtitle1022" begin="41971666666t" end="41999583333t" region="region0" style="style0">It's that…</p>
+<p xml:id="subtitle1023" begin="42000416666t" end="42024166666t" region="region0" style="style0">I'm in love with you!</p>
+<p xml:id="subtitle1024" begin="42055416666t" end="42085416666t" region="region0" style="style0">Requesting permission to speak freely?</p>
+<p xml:id="subtitle1025" begin="42095833333t" end="42104166666t" region="region0" style="style0">Granted.</p>
+<p xml:id="subtitle1026" begin="42110416666t" end="42118750000t" region="region0" style="style0">Same here.</p>
+<p xml:id="subtitle1027" begin="42119583333t" end="42130416666t" region="region0" style="style0">I'm also…</p>
+<p xml:id="subtitle1028" begin="42156666666t" end="42177083333t" region="region0" style="style0">in love with me too!</p>
+<p xml:id="subtitle1029" begin="42182916666t" end="42206666666t" region="region0" style="style0">Hey, don't be mad.</p>
+<p xml:id="subtitle1030" begin="42207500000t" end="42238333333t" region="region0" style="style0">I love me, but I love you…</p>
+<p xml:id="subtitle1031" begin="42239166666t" end="42261250000t" region="region0" style="style0">even more than I love me.</p>
+<p xml:id="subtitle1032" begin="42361666666t" end="42390416666t" region="region0" style="style0">Wow! What is this place?</p>
+<p xml:id="subtitle1033" begin="42420833333t" end="42432916666t" region="region0" style="style0">That's the last batch.</p>
+<p xml:id="subtitle1034" begin="42433750000t" end="42456250000t" region="region0" style="style0">-Send them all out.<br/>-Got it.</p>
+<p xml:id="subtitle1035" begin="42548333333t" end="42582916666t" region="region0" style="style0">Oh man. I'm gonna miss nap time!</p>
+<p xml:id="subtitle1036" begin="42601250000t" end="42622500000t" region="region0" style="style0">Step aside! I'm in a hurry here!</p>
+<p xml:id="subtitle1037" begin="42652500000t" end="42661250000t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1038" begin="42667916666t" end="42682083333t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1039" begin="42710416666t" end="42732083333t" region="region0" style="style0">Hey, excuse me.</p>
+<p xml:id="subtitle1040" begin="42732916666t" end="42750000000t" region="region0" style="style0">Where's the nap room?</p>
+<p xml:id="subtitle1041" begin="42750833333t" end="42762500000t" region="region0" style="style0">Nap room?</p>
+<p xml:id="subtitle1042" begin="42763333333t" end="42778333333t" region="region0" style="style0">We're the bad guys here.</p>
+<p xml:id="subtitle1043" begin="42779166666t" end="42790416666t" region="region0" style="style0">We don't take naps!</p>
+<p xml:id="subtitle1044" begin="42791250000t" end="42812083333t" region="region0" style="style0">-Buzz off!<br/>-…around the world!</p>
+<p xml:id="subtitle1045" begin="42812916666t" end="42845000000t" region="region0" style="style0">After that, we'll be able<br/>to link them all up together</p>
+<p xml:id="subtitle1046" begin="42845833333t" end="42874166666t" region="region0" style="style0">and activate the domes from right here.</p>
+<p xml:id="subtitle1047" begin="42875000000t" end="42903333333t" region="region0" style="style0">Before, if just one dome<br/>ends up going down,</p>
+<p xml:id="subtitle1048" begin="42904166666t" end="42932500000t" region="region0" style="style0">it would take<br/>the whole simulation network with it.</p>
+<p xml:id="subtitle1049" begin="42933333333t" end="42969166666t" region="region0" style="style0">But this time, using new YCore technology,</p>
+<p xml:id="subtitle1050" begin="42970000000t" end="43000833333t" region="region0" style="style0">we just need to focus<br/>on a single location.</p>
+<p xml:id="subtitle1051" begin="43001666666t" end="43020833333t" region="region0" style="style0">As long as one of them remains,</p>
+<p xml:id="subtitle1052" begin="43021666666t" end="43044166666t" region="region0" style="style0">the Invasion Dome will continue to expand</p>
+<p xml:id="subtitle1053" begin="43045000000t" end="43074583333t" region="region0" style="style0">until it covers the entire planet!</p>
+<p xml:id="subtitle1054" begin="43089583333t" end="43130000000t" region="region0" style="style0">Now, every YCore user will be sucked</p>
+<p xml:id="subtitle1055" begin="43130833333t" end="43160000000t" region="region0" style="style0">into the dome<br/>and transformed into monsters</p>
+<p xml:id="subtitle1056" begin="43160833333t" end="43178333333t" region="region0" style="style0">ready to do our bidding.</p>
+<p xml:id="subtitle1057" begin="43179166666t" end="43211666666t" region="region0" style="style0">Your job will be to control them all<br/>and upgrade them remotely.</p>
+<p xml:id="subtitle1058" begin="43212500000t" end="43225416666t" region="region0" style="style0">And…</p>
+<p xml:id="subtitle1059" begin="43226250000t" end="43253333333t" region="region0" style="style0">I've made a few changes.</p>
+<p xml:id="subtitle1060" begin="43254166666t" end="43300416666t" region="region0" style="style0">Anyone who enters the dome<br/>only gets three lives.</p>
+<p xml:id="subtitle1061" begin="43301250000t" end="43343333333t" region="region0" style="style0">That includes lives remaining<br/>from past simulations.</p>
+<p xml:id="subtitle1062" begin="43351666666t" end="43377916666t" region="region0" style="style0">Oh. I'm writing this down.</p>
+<p xml:id="subtitle1063" begin="43378750000t" end="43403333333t" region="region0" style="style0">And Team PAPA?<br/>What happens if they show up?</p>
+<p xml:id="subtitle1064" begin="43404166666t" end="43417083333t" region="region0" style="style0">Relax, bro.</p>
+<p xml:id="subtitle1065" begin="43417916666t" end="43437083333t" region="region0" style="style0">That's why we have Pipi.</p>
+<p xml:id="subtitle1066" begin="43437916666t" end="43465000000t" region="region0" style="style0"><span style="style1">Help me! Somebody!</span></p>
+<p xml:id="subtitle1067" begin="43465833333t" end="43490833333t" region="region0" style="style0"><span style="style1">-Help!</span><br/>-Huh? Pipi?</p>
+<p xml:id="subtitle1068" begin="43491666666t" end="43514583333t" region="region0" style="style0">Looks like<br/>I'll have to rescue Pipi now too.</p>
+<p xml:id="subtitle1069" begin="43515416666t" end="43540416666t" region="region0" style="style0">Enough! Get to your stations!</p>
+<p xml:id="subtitle1070" begin="43541250000t" end="43563333333t" region="region0" style="style0">The invasion's not gonna start itself.</p>
+<p xml:id="subtitle1071" begin="43564166666t" end="43574583333t" region="region0" style="style0">-Yes, Boss!<br/>-Yes, Boss!</p>
+<p xml:id="subtitle1072" begin="43575416666t" end="43591666666t" region="region0" style="style0">Okay, Boss!</p>
+<p xml:id="subtitle1073" begin="43639583333t" end="43664583333t" region="region0" style="style0">Hey! Why are you wearing that helmet?</p>
+<p xml:id="subtitle1074" begin="43665416666t" end="43684166666t" region="region0" style="style0">It's okay. I'm good, Mr. Alien.</p>
+<p xml:id="subtitle1075" begin="43685000000t" end="43700833333t" region="region0" style="style0">I like wearing this helmet.</p>
+<p xml:id="subtitle1076" begin="43701666666t" end="43725416666t" region="region0" style="style0">Safety first, am I right?</p>
+<p xml:id="subtitle1077" begin="43755833333t" end="43774583333t" region="region0" style="style0">It's the nap room kid. Here!</p>
+<p xml:id="subtitle1078" begin="43775416666t" end="43787916666t" region="region0" style="style0">I'll take it off for you.</p>
+<p xml:id="subtitle1079" begin="43852500000t" end="43865416666t" region="region0" style="style0">Oh, good!</p>
+<p xml:id="subtitle1080" begin="43866250000t" end="43892500000t" region="region0" style="style0">You're already wearing<br/>your human disguise.</p>
+<p xml:id="subtitle1081" begin="43893333333t" end="43905416666t" region="region0" style="style0">Gold star for you.</p>
+<p xml:id="subtitle1082" begin="43906250000t" end="43932916666t" region="region0" style="style0">Activate the disguise now.</p>
+<p xml:id="subtitle1083" begin="43956250000t" end="43996666666t" region="region0" style="style0">-I make a pretty handsome human, don't I?<br/>-Wow!</p>
+<p xml:id="subtitle1084" begin="44010416666t" end="44037500000t" region="region0" style="style0">Yay! We finally got them, Gopal!</p>
+<p xml:id="subtitle1085" begin="44038333333t" end="44054166666t" region="region0" style="style0">Come on, BoBoiBoy!</p>
+<p xml:id="subtitle1086" begin="44063333333t" end="44097916666t" region="region0" style="style0">Wow! Awesome!</p>
+<p xml:id="subtitle1087" begin="44098750000t" end="44122083333t" region="region0" style="style0">Put it on. It's about to start!</p>
+<p xml:id="subtitle1088" begin="44230416666t" end="44285000000t" region="region0" style="style0">Welcome to the launch<br/>of the latest device from YCore!</p>
+<p xml:id="subtitle1089" begin="44285833333t" end="44300416666t" region="region0" style="style0">Yes!</p>
+<p xml:id="subtitle1090" begin="44301250000t" end="44342500000t" region="region0" style="style0">And the thousands of headsets<br/>have been given out for free!</p>
+<p xml:id="subtitle1091" begin="44349583333t" end="44407916666t" region="region0" style="style0">Here are the last two lucky human beings<br/>to receive them.</p>
+<p xml:id="subtitle1092" begin="44414166666t" end="44435833333t" region="region0" style="style0">Hey! That's us on TV, Gopal!</p>
+<p xml:id="subtitle1093" begin="44436666666t" end="44491250000t" region="region0" style="style0">Today, we will step into<br/>a new world of technology!</p>
+<p xml:id="subtitle1094" begin="44492083333t" end="44512500000t" region="region0" style="style0">Wow! What a cool launch gimmick!</p>
+<p xml:id="subtitle1095" begin="44513333333t" end="44535833333t" region="region0" style="style0">In five…</p>
+<p xml:id="subtitle1096" begin="44536666666t" end="44551666666t" region="region0" style="style0">Four…</p>
+<p xml:id="subtitle1097" begin="44552500000t" end="44569166666t" region="region0" style="style0">-Three…<br/>-Three…</p>
+<p xml:id="subtitle1098" begin="44570000000t" end="44583333333t" region="region0" style="style0">-Two…<br/>-Two…</p>
+<p xml:id="subtitle1099" begin="44590416666t" end="44606250000t" region="region0" style="style0">I'm so excited!</p>
+<p xml:id="subtitle1100" begin="44607083333t" end="44628750000t" region="region0" style="style0">One!</p>
+<p xml:id="subtitle1101" begin="44692916666t" end="44739583333t" region="region0" style="style0">Now, activate the Simulation Dome!</p>
+<p xml:id="subtitle1102" begin="44912500000t" end="44927916666t" region="region0" style="style0">What's going on?</p>
+<p xml:id="subtitle1103" begin="44980000000t" end="45018750000t" region="region0" style="style0">Transfer the players<br/>into the Invasion Dome.</p>
+<p xml:id="subtitle1104" begin="45019583333t" end="45032083333t" region="region0" style="style0">Yes, sir.</p>
+<p xml:id="subtitle1105" begin="45053750000t" end="45078333333t" region="region0" style="style0">Hey! Gopal!</p>
+<p xml:id="subtitle1106" begin="45079166666t" end="45101250000t" region="region0" style="style0">What is happening?</p>
+<p xml:id="subtitle1107" begin="45166250000t" end="45178750000t" region="region0" style="style0">-Huh?<br/>-Huh?</p>
+<p xml:id="subtitle1108" begin="45225416666t" end="45265833333t" region="region0" style="style0">Control them and attack!</p>
+<p xml:id="subtitle1109" begin="45387916666t" end="45415000000t" region="region0" style="style0">Looks like their invasion<br/>is already underway.</p>
+<p xml:id="subtitle1110" begin="45415833333t" end="45430833333t" region="region0" style="style0">We have to rescue Pipi</p>
+<p xml:id="subtitle1111" begin="45431666666t" end="45462083333t" region="region0" style="style0">and extract the Power Sphera Cimubot<br/>from the dome.</p>
+<p xml:id="subtitle1112" begin="45462916666t" end="45486250000t" region="region0" style="style0">Zila, you'll send help from the outside.</p>
+<p xml:id="subtitle1113" begin="45487083333t" end="45501250000t" region="region0" style="style0">Yeah, copy.</p>
+<p xml:id="subtitle1114" begin="45502083333t" end="45516250000t" region="region0" style="style0">But will Papa be--</p>
+<p xml:id="subtitle1115" begin="45517083333t" end="45535416666t" region="region0" style="style0">Hey, of course I can!</p>
+<p xml:id="subtitle1116" begin="45536250000t" end="45560000000t" region="region0" style="style0">This is PAPA, okay?</p>
+<p xml:id="subtitle1117" begin="45560833333t" end="45571666666t" region="region0" style="style0">PAPA!</p>
+<p xml:id="subtitle1118" begin="45572500000t" end="45599166666t" region="region0" style="style0">Parental Avenger, Partner Admirer.</p>
+<p xml:id="subtitle1119" begin="45620000000t" end="45630000000t" region="region0" style="style0">Not again!</p>
+<p xml:id="subtitle1120" begin="45676666666t" end="45694583333t" region="region0" style="style0">Hey! Help!</p>
+<p xml:id="subtitle1121" begin="45983750000t" end="45994583333t" region="region0" style="style0">Drop now!</p>
+<p xml:id="subtitle1122" begin="46043333333t" end="46065000000t" region="region0" style="style0">We're safe… Huh?</p>
+<p xml:id="subtitle1123" begin="46071250000t" end="46082916666t" region="region0" style="style0">Oh no.</p>
+<p xml:id="subtitle1124" begin="46083750000t" end="46108333333t" region="region0" style="style0">Me and my big mouth!</p>
+<p xml:id="subtitle1125" begin="46159583333t" end="46173750000t" region="region0" style="style0">Game on!</p>
+<p xml:id="subtitle1126" begin="46308333333t" end="46325416666t" region="region0" style="style0">Here, take this!</p>
+<p xml:id="subtitle1127" begin="46415416666t" end="46439583333t" region="region0" style="style0">Boss! Team PAPA… They're here!</p>
+<p xml:id="subtitle1128" begin="46440416666t" end="46461666666t" region="region0" style="style0">Yes, I can see that!</p>
+<p xml:id="subtitle1129" begin="46462500000t" end="46487916666t" region="region0" style="style0">Send two brute staff to attack them now!</p>
+<p xml:id="subtitle1130" begin="46488750000t" end="46506250000t" region="region0" style="style0">Good. Maintain your position.</p>
+<p xml:id="subtitle1131" begin="46507083333t" end="46537916666t" region="region0" style="style0">This monorail is heading straight<br/>to the target location.</p>
+<p xml:id="subtitle1132" begin="46579583333t" end="46607083333t" region="region0" style="style0">Hey! What are those things?</p>
+<p xml:id="subtitle1133" begin="46816250000t" end="46846250000t" region="region0" style="style0">Huh? Do I know you two from somewhere?</p>
+<p xml:id="subtitle1134" begin="46856666666t" end="46871250000t" region="region0" style="style0">Who cares?</p>
+<p xml:id="subtitle1135" begin="46896666666t" end="46907083333t" region="region0" style="style0">Take this!</p>
+<p xml:id="subtitle1136" begin="46941666666t" end="46963750000t" region="region0" style="style0">Huh? That didn't do anything!</p>
+<p xml:id="subtitle1137" begin="46987083333t" end="47005416666t" region="region0" style="style0">Kachax!</p>
+<p xml:id="subtitle1138" begin="47026666666t" end="47042500000t" region="region0" style="style0">Huh? Kachax lost a life!</p>
+<p xml:id="subtitle1139" begin="47043333333t" end="47053750000t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1140" begin="47392916666t" end="47417083333t" region="region0" style="style0">Mama! Send us a Power Up! Hurry!</p>
+<p xml:id="subtitle1141" begin="47680833333t" end="47689166666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1142" begin="47690000000t" end="47706666666t" region="region0" style="style0">My glasses turned into candy?</p>
+<p xml:id="subtitle1143" begin="47864166666t" end="47887083333t" region="region0" style="style0">Hey!</p>
+<p xml:id="subtitle1144" begin="47906666666t" end="47922083333t" region="region0" style="style0">Kachax's only got one life left!</p>
+<p xml:id="subtitle1145" begin="47922916666t" end="47941250000t" region="region0" style="style0">We need some help, Mama!</p>
+<p xml:id="subtitle1146" begin="47942083333t" end="47959166666t" region="region0" style="style0">Hang on!</p>
+<p xml:id="subtitle1147" begin="48157083333t" end="48171250000t" region="region0" style="style0">Here, take this Power Up!</p>
+<p xml:id="subtitle1148" begin="48372916666t" end="48395833333t" region="region0" style="style0">Power Up, Invincibility!</p>
+<p xml:id="subtitle1149" begin="48396666666t" end="48430416666t" region="region0" style="style0">And the Cane of Papa!</p>
+<p xml:id="subtitle1150" begin="48519583333t" end="48540000000t" region="region0" style="style0">Watch out, Zola!</p>
+<p xml:id="subtitle1151" begin="48594166666t" end="48616250000t" region="region0" style="style0">I'm sorry, but playtime…</p>
+<p xml:id="subtitle1152" begin="48617083333t" end="48643750000t" region="region0" style="style0">is over!</p>
+<p xml:id="subtitle1153" begin="48788333333t" end="48816666666t" region="region0" style="style0">Run!</p>
+<p xml:id="subtitle1154" begin="48930833333t" end="48962500000t" region="region0" style="style0">Mama, what took you so long just now?</p>
+<p xml:id="subtitle1155" begin="48963333333t" end="48986666666t" region="region0" style="style0"><span style="style1">Sorry, I was fighting some aliens.</span></p>
+<p xml:id="subtitle1156" begin="48987500000t" end="49015416666t" region="region0" style="style0">Huh? Are you serious?</p>
+<p xml:id="subtitle1157" begin="49029166666t" end="49044166666t" region="region0" style="style0">Bring Pipi here to me!</p>
+<p xml:id="subtitle1158" begin="49050833333t" end="49073750000t" region="region0" style="style0">The prisoners! They've escaped!</p>
+<p xml:id="subtitle1159" begin="49084166666t" end="49100000000t" region="region0" style="style0">What?</p>
+<p xml:id="subtitle1160" begin="49109583333t" end="49130000000t" region="region0" style="style0"><span style="style1">Take care of yourself, okay?</span></p>
+<p xml:id="subtitle1161" begin="49130833333t" end="49160833333t" region="region0" style="style0">I can't believe the aliens<br/>actually attacked you over there.</p>
+<p xml:id="subtitle1162" begin="49161666666t" end="49175833333t" region="region0" style="style0">Enough of that, Zola.</p>
+<p xml:id="subtitle1163" begin="49176666666t" end="49194583333t" region="region0" style="style0">Zila can take care of herself.</p>
+<p xml:id="subtitle1164" begin="49195416666t" end="49216666666t" region="region0" style="style0"><span style="style1">Be careful. Okay, sir?</span></p>
+<p xml:id="subtitle1165" begin="49217500000t" end="49233333333t" region="region0" style="style0">Huh? Otoi?</p>
+<p xml:id="subtitle1166" begin="49234166666t" end="49259166666t" region="region0" style="style0">What are you doing in there?<br/>Hey, come out!</p>
+<p xml:id="subtitle1167" begin="49260000000t" end="49293750000t" region="region0" style="style0"><span style="style1">Oh. I'm actually</span><br/><span style="style1">inside the spaceship, sir.</span></p>
+<p xml:id="subtitle1168" begin="49294583333t" end="49315000000t" region="region0" style="style0">I found a secret room.</p>
+<p xml:id="subtitle1169" begin="49315833333t" end="49347083333t" region="region0" style="style0">-Hey, since when did you--<br/>-Papa! Mama!</p>
+<p xml:id="subtitle1170" begin="49347916666t" end="49360000000t" region="region0" style="style0">Huh? Pipi?</p>
+<p xml:id="subtitle1171" begin="49360833333t" end="49378750000t" region="region0" style="style0">Huh? My girl!</p>
+<p xml:id="subtitle1172" begin="49388750000t" end="49403750000t" region="region0" style="style0">Are you okay, Pipi?</p>
+<p xml:id="subtitle1173" begin="49404583333t" end="49423333333t" region="region0" style="style0">Why are you wearing that mask?</p>
+<p xml:id="subtitle1174" begin="49424166666t" end="49446666666t" region="region0" style="style0"><span style="style1">The alien made me do it.</span></p>
+<p xml:id="subtitle1175" begin="49447500000t" end="49471666666t" region="region0" style="style0"><span style="style1">Good thing that Otoi came to rescue us.</span></p>
+<p xml:id="subtitle1176" begin="49472500000t" end="49490000000t" region="region0" style="style0">Who's &quot;us&quot;?</p>
+<p xml:id="subtitle1177" begin="49490833333t" end="49509583333t" region="region0" style="style0">Wait there! Papa is coming to save you!</p>
+<p xml:id="subtitle1178" begin="49510416666t" end="49530833333t" region="region0" style="style0">Huh? Hey, behind you, Pipi!</p>
+<p xml:id="subtitle1179" begin="49539166666t" end="49573333333t" region="region0" style="style0">Now, sir. You shouldn't just assume.</p>
+<p xml:id="subtitle1180" begin="49574166666t" end="49604166666t" region="region0" style="style0">Mr. Berlien over here<br/>is a very good alien.</p>
+<p xml:id="subtitle1181" begin="49605000000t" end="49624166666t" region="region0" style="style0">Huh? You call that face good?</p>
+<p xml:id="subtitle1182" begin="49625000000t" end="49666250000t" region="region0" style="style0">Yeah. The two of us were locked up<br/>together in the same prison.</p>
+<p xml:id="subtitle1183" begin="49667083333t" end="49697083333t" region="region0" style="style0"><span style="style1">For years, I've been imprisoned</span><br/><span style="style1">by that traitor.</span></p>
+<p xml:id="subtitle1184" begin="49697916666t" end="49730000000t" region="region0" style="style0"><span style="style1">He lies to everyone around him</span><br/><span style="style1">to get his way.</span></p>
+<p xml:id="subtitle1185" begin="49745416666t" end="49770416666t" region="region0" style="style0">He contacted Team PAPA!</p>
+<p xml:id="subtitle1186" begin="49777500000t" end="49804166666t" region="region0" style="style0"><span style="style1">He used to be my spy back in the day.</span></p>
+<p xml:id="subtitle1187" begin="49805000000t" end="49852083333t" region="region0" style="style0"><span style="style1">He was sent to infiltrate and sabotage</span><br/><span style="style1">Team PAPA's operations unnoticed.</span></p>
+<p xml:id="subtitle1188" begin="49852916666t" end="49879583333t" region="region0" style="style0">You collaborated with a human<br/>as a double agent?</p>
+<p xml:id="subtitle1189" begin="49880416666t" end="49907500000t" region="region0" style="style0"><span style="style1">Yes, but after we succeeded,</span></p>
+<p xml:id="subtitle1190" begin="49908333333t" end="49924166666t" region="region0" style="style0"><span style="style1">he double-crossed me</span></p>
+<p xml:id="subtitle1191" begin="49925000000t" end="49955416666t" region="region0" style="style0"><span style="style1">and took over my invasion operation!</span></p>
+<p xml:id="subtitle1192" begin="49961666666t" end="49990416666t" region="region0" style="style0">He's revealing<br/>all of my deepest, darkest secrets!</p>
+<p xml:id="subtitle1193" begin="49991250000t" end="50018333333t" region="region0" style="style0">Hey, find him quickly and shut him up!</p>
+<p xml:id="subtitle1194" begin="50019166666t" end="50062083333t" region="region0" style="style0"><span style="style1">Then he locked me in my own prison</span><br/><span style="style1">and threw away the key.</span></p>
+<p xml:id="subtitle1195" begin="50062916666t" end="50105000000t" region="region0" style="style0"><span style="style1">If it weren't for these two,</span><br/><span style="style1">I'm not certain I would have ever escaped.</span></p>
+<p xml:id="subtitle1196" begin="50105833333t" end="50140833333t" region="region0" style="style0"><span style="style1">You see? That's why</span><br/><span style="style1">we've got to find a way to work together.</span></p>
+<p xml:id="subtitle1197" begin="50141666666t" end="50152500000t" region="region0" style="style0"><span style="style1">Huh?</span></p>
+<p xml:id="subtitle1198" begin="50153333333t" end="50173750000t" region="region0" style="style0"><span style="style1">You want to work together?</span></p>
+<p xml:id="subtitle1199" begin="50174583333t" end="50190416666t" region="region0" style="style0">Not a chance!</p>
+<p xml:id="subtitle1200" begin="50191250000t" end="50219583333t" region="region0" style="style0">Huh? What? What is this light?</p>
+<p xml:id="subtitle1201" begin="50220416666t" end="50238750000t" region="region0" style="style0">What's happening to me?</p>
+<p xml:id="subtitle1202" begin="50389166666t" end="50404583333t" region="region0" style="style0">Now go…</p>
+<p xml:id="subtitle1203" begin="50434583333t" end="50454583333t" region="region0" style="style0">to your beloved Papa!</p>
+<p xml:id="subtitle1204" begin="50460833333t" end="50478333333t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle1205" begin="50479166666t" end="50494583333t" region="region0" style="style0">-Pipi!<br/>-Pipi!</p>
+<p xml:id="subtitle1206" begin="50495416666t" end="50514583333t" region="region0" style="style0">Help me!</p>
+<p xml:id="subtitle1207" begin="50619583333t" end="50642083333t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle1208" begin="50658750000t" end="50683333333t" region="region0" style="style0">You've gone too far, YonB!</p>
+<p xml:id="subtitle1209" begin="50684166666t" end="50697083333t" region="region0" style="style0">Really?</p>
+<p xml:id="subtitle1210" begin="50720000000t" end="50745833333t" region="region0" style="style0">Wait till you see this!</p>
+<p xml:id="subtitle1211" begin="50746666666t" end="50775833333t" region="region0" style="style0">Transform!</p>
+<p xml:id="subtitle1212" begin="50830000000t" end="50848750000t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle1213" begin="50915833333t" end="50933333333t" region="region0" style="style0">My baby…</p>
+<p xml:id="subtitle1214" begin="51134583333t" end="51151666666t" region="region0" style="style0">Devour him,</p>
+<p xml:id="subtitle1215" begin="51152500000t" end="51172083333t" region="region0" style="style0">Pipisaurus!</p>
+<p xml:id="subtitle1216" begin="51215000000t" end="51231250000t" region="region0" style="style0">Pipi's turned into a monster!</p>
+<p xml:id="subtitle1217" begin="51232083333t" end="51250000000t" region="region0" style="style0"><span style="style1">She can't control herself!</span></p>
+<p xml:id="subtitle1218" begin="51256250000t" end="51269166666t" region="region0" style="style0">Sending Power Ups!</p>
+<p xml:id="subtitle1219" begin="51467500000t" end="51500000000t" region="region0" style="style0">You think you're the only one who can fly?</p>
+<p xml:id="subtitle1220" begin="51553333333t" end="51562500000t" region="region0" style="style0">Power Up!</p>
+<p xml:id="subtitle1221" begin="51578333333t" end="51595833333t" region="region0" style="style0">Teleportal Gun!</p>
+<p xml:id="subtitle1222" begin="51670833333t" end="51684166666t" region="region0" style="style0">Help!</p>
+<p xml:id="subtitle1223" begin="51744166666t" end="51771250000t" region="region0" style="style0">Going somewhere?</p>
+<p xml:id="subtitle1224" begin="51918333333t" end="51930416666t" region="region0" style="style0">Stop, Pipi!</p>
+<p xml:id="subtitle1225" begin="51931250000t" end="51943750000t" region="region0" style="style0">Pipi, no!</p>
+<p xml:id="subtitle1226" begin="52093333333t" end="52102083333t" region="region0" style="style0">Oh no!</p>
+<p xml:id="subtitle1227" begin="52117916666t" end="52143750000t" region="region0" style="style0">Move, Kachax!</p>
+<p xml:id="subtitle1228" begin="52215416666t" end="52237916666t" region="region0" style="style0">Pipi just ate Papa…</p>
+<p xml:id="subtitle1229" begin="52279583333t" end="52312083333t" region="region0" style="style0">Don't worry.<br/>Zola still has two lives left.</p>
+<p xml:id="subtitle1230" begin="52318333333t" end="52338750000t" region="region0" style="style0"><span style="style1">Huh? No, he doesn't.</span></p>
+<p xml:id="subtitle1231" begin="52339583333t" end="52373333333t" region="region0" style="style0">Mr. Papa actually lost a life<br/>in the forest earlier.</p>
+<p xml:id="subtitle1232" begin="52374166666t" end="52420000000t" region="region0" style="style0">Anyone who enters the dome<br/>only gets three lives.</p>
+<p xml:id="subtitle1233" begin="52420833333t" end="52460416666t" region="region0" style="style0"><span style="style1">That includes lives remaining</span><br/><span style="style1">from past simulations.</span></p>
+<p xml:id="subtitle1234" begin="52461250000t" end="52494583333t" region="region0" style="style0">Based on before,<br/>he's down to his last life.</p>
+<p xml:id="subtitle1235" begin="52509583333t" end="52521666666t" region="region0" style="style0">No!</p>
+<p xml:id="subtitle1236" begin="52522500000t" end="52567500000t" region="region0" style="style0">He lost another when I ate him<br/>during the first invasion years ago!</p>
+<p xml:id="subtitle1237" begin="52582500000t" end="52601666666t" region="region0" style="style0">So that was…</p>
+<p xml:id="subtitle1238" begin="52602500000t" end="52627916666t" region="region0" style="style0">That was Papa's last life…</p>
+<p xml:id="subtitle1239" begin="52726666666t" end="52747083333t" region="region0" style="style0">Game over,</p>
+<p xml:id="subtitle1240" begin="52747916666t" end="52761250000t" region="region0" style="style0">Zola.</p>
+<p xml:id="subtitle1241" begin="53455833333t" end="53471666666t" region="region0" style="style0">My baby girl,</p>
+<p xml:id="subtitle1242" begin="53477916666t" end="53492083333t" region="region0" style="style0">I love you.</p>
+<p xml:id="subtitle1243" begin="53711250000t" end="53728333333t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle1244" begin="53769583333t" end="53800416666t" region="region0" style="style0">How could you do that to Zola, YonB?</p>
+<p xml:id="subtitle1245" begin="54009583333t" end="54052500000t" region="region0" style="style0">You only have<br/>one life left yourself, Kachax.</p>
+<p xml:id="subtitle1246" begin="54072916666t" end="54094583333t" region="region0" style="style0">Game over!</p>
+<p xml:id="subtitle1247" begin="54130000000t" end="54140833333t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1248" begin="54330000000t" end="54353750000t" region="region0" style="style0">The game may be over,</p>
+<p xml:id="subtitle1249" begin="54354583333t" end="54379166666t" region="region0" style="style0">but that doesn't mean</p>
+<p xml:id="subtitle1250" begin="54380000000t" end="54414583333t" region="region0" style="style0">I'm over the game!</p>
+<p xml:id="subtitle1251" begin="54447083333t" end="54483750000t" region="region0" style="style0">But you… You used all your lives already!</p>
+<p xml:id="subtitle1252" begin="54484583333t" end="54519583333t" region="region0" style="style0"><span style="style1">Simple. It's because I hacked in</span><br/><span style="style1">one more life for him</span></p>
+<p xml:id="subtitle1253" begin="54520416666t" end="54552083333t" region="region0" style="style0"><span style="style1">and I used that belt you invented</span><br/><span style="style1">to deliver it!</span></p>
+<p xml:id="subtitle1254" begin="54797500000t" end="54812500000t" region="region0" style="style0">Hey!</p>
+<p xml:id="subtitle1255" begin="54918333333t" end="54931666666t" region="region0" style="style0">Zola…</p>
+<p xml:id="subtitle1256" begin="55136666666t" end="55153750000t" region="region1" style="style0">-Stage clear!<br/>-Stage clear!</p>
+<p xml:id="subtitle1257" begin="55200833333t" end="55221250000t" region="region0" style="style0">Attack, Pipisaurus!</p>
+<p xml:id="subtitle1258" begin="55261250000t" end="55277500000t" region="region0" style="style0">Huh? Hey, what's going on?</p>
+<p xml:id="subtitle1259" begin="55278333333t" end="55294583333t" region="region0" style="style0">Hey, move it!</p>
+<p xml:id="subtitle1260" begin="55295416666t" end="55308333333t" region="region0" style="style0">What's the matter, mister?</p>
+<p xml:id="subtitle1261" begin="55309166666t" end="55331666666t" region="region0" style="style0">Did you lose control or something?</p>
+<p xml:id="subtitle1262" begin="55345000000t" end="55379583333t" region="region0" style="style0">I've disconnected your controls over her.</p>
+<p xml:id="subtitle1263" begin="55425000000t" end="55440416666t" region="region0" style="style0">My daughter!</p>
+<p xml:id="subtitle1264" begin="55451250000t" end="55465000000t" region="region0" style="style0">Hey, hold on!</p>
+<p xml:id="subtitle1265" begin="55480000000t" end="55520833333t" region="region0" style="style0">Oh man. There goes another life.</p>
+<p xml:id="subtitle1266" begin="55555833333t" end="55572500000t" region="region0" style="style0">Huh? It's okay.</p>
+<p xml:id="subtitle1267" begin="55573333333t" end="55597083333t" region="region0" style="style0">We can add as many lives as we want.</p>
+<p xml:id="subtitle1268" begin="55610416666t" end="55626666666t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle1269" begin="55690000000t" end="55722500000t" region="region0" style="style0">You really wanna play<br/>this game with me, huh?</p>
+<p xml:id="subtitle1270" begin="55723333333t" end="55763750000t" region="region0" style="style0">Okay then.<br/>I'll have to deal with you myself!</p>
+<p xml:id="subtitle1271" begin="55815833333t" end="55832500000t" region="region0" style="style0">Better hold on tight.</p>
+<p xml:id="subtitle1272" begin="55833333333t" end="55843750000t" region="region0" style="style0"><span style="style1">Hurry, Papa!</span></p>
+<p xml:id="subtitle1273" begin="55844583333t" end="55869166666t" region="region0" style="style0"><span style="style1">Get Pipi out of the dome!</span></p>
+<p xml:id="subtitle1274" begin="55870000000t" end="55892500000t" region="region0" style="style0">Then she can transform<br/>back to her normal self.</p>
+<p xml:id="subtitle1275" begin="55893333333t" end="55907916666t" region="region0" style="style0">Not just yet.</p>
+<p xml:id="subtitle1276" begin="55908750000t" end="55945833333t" region="region0" style="style0">After all,<br/>we still have to defeat the final boss.</p>
+<p xml:id="subtitle1277" begin="55946666666t" end="55977500000t" region="region0" style="style0">You go.<br/>I'll get the Power Sphera out of there.</p>
+<p xml:id="subtitle1278" begin="56175833333t" end="56210416666t" region="region0" style="style0">YonB's spaceship can turn into a robot?</p>
+<p xml:id="subtitle1279" begin="56238333333t" end="56270000000t" region="region0" style="style0">Here. Take all these extra lives, mister!</p>
+<p xml:id="subtitle1280" begin="56326250000t" end="56354166666t" region="region0" style="style0">It's time to play.</p>
+<p xml:id="subtitle1281" begin="56355000000t" end="56372500000t" region="region0" style="style0">Game on!</p>
+<p xml:id="subtitle1282" begin="56373333333t" end="56396250000t" region="region0" style="style0"><span style="style1">Final boss!</span></p>
+<p xml:id="subtitle1283" begin="56397083333t" end="56409166666t" region="region0" style="style0">Come on!</p>
+<p xml:id="subtitle1284" begin="56410000000t" end="56430416666t" region="region0" style="style0">Attack him, Pipi!</p>
+<p xml:id="subtitle1285" begin="56513333333t" end="56533750000t" region="region0" style="style0">Huh? Dodge, Pipi!</p>
+<p xml:id="subtitle1286" begin="56606666666t" end="56626666666t" region="region0" style="style0">Papa, I've sent you all the Power Ups!</p>
+<p xml:id="subtitle1287" begin="56627500000t" end="56650833333t" region="region0" style="style0"><span style="style1">Use your mask</span><br/><span style="style1">to find the robot's weakness!</span></p>
+<p xml:id="subtitle1288" begin="56672500000t" end="56685833333t" region="region0" style="style0">Okay!</p>
+<p xml:id="subtitle1289" begin="56695000000t" end="56707916666t" region="region0" style="style0">Found it!</p>
+<p xml:id="subtitle1290" begin="56714166666t" end="56732083333t" region="region0" style="style0">Shoot its armpits!</p>
+<p xml:id="subtitle1291" begin="56757916666t" end="56778750000t" region="region0" style="style0">Aim there, Pipi!</p>
+<p xml:id="subtitle1292" begin="56836250000t" end="56855416666t" region="region0" style="style0">You're really asking for it!</p>
+<p xml:id="subtitle1293" begin="56944166666t" end="56975416666t" region="region0" style="style0">Finally, the dome's movement stopped.</p>
+<p xml:id="subtitle1294" begin="57134583333t" end="57150833333t" region="region0" style="style0">It's over for you!</p>
+<p xml:id="subtitle1295" begin="57151666666t" end="57169166666t" region="region0" style="style0">-Not so fast!<br/>-Huh?</p>
+<p xml:id="subtitle1296" begin="57385416666t" end="57407916666t" region="region0" style="style0">Mama!</p>
+<p xml:id="subtitle1297" begin="57408750000t" end="57427500000t" region="region0" style="style0">My darling!</p>
+<p xml:id="subtitle1298" begin="57482500000t" end="57491666666t" region="region0" style="style0">Mama…</p>
+<p xml:id="subtitle1299" begin="57492500000t" end="57510000000t" region="region0" style="style0">Mama has joined us!</p>
+<p xml:id="subtitle1300" begin="57510833333t" end="57545416666t" region="region0" style="style0">This just became a family reunion!</p>
+<p xml:id="subtitle1301" begin="57546250000t" end="57569166666t" region="region0" style="style0">Attack!</p>
+<p xml:id="subtitle1302" begin="57645000000t" end="57660416666t" region="region0" style="style0">Drop me here!</p>
+<p xml:id="subtitle1303" begin="57689166666t" end="57702500000t" region="region0" style="style0">Chew on this!</p>
+<p xml:id="subtitle1304" begin="57771250000t" end="57797916666t" region="region0" style="style0">Mega Cannon!</p>
+<p xml:id="subtitle1305" begin="57886250000t" end="57899166666t" region="region0" style="style0">Wipe them out!</p>
+<p xml:id="subtitle1306" begin="58016250000t" end="58046666666t" region="region0" style="style0">Hey, Pipi only has one life left.</p>
+<p xml:id="subtitle1307" begin="58047500000t" end="58081666666t" region="region0" style="style0">You may have unlimited lives, Zola.</p>
+<p xml:id="subtitle1308" begin="58082500000t" end="58094166666t" region="region0" style="style0">But…</p>
+<p xml:id="subtitle1309" begin="58095000000t" end="58129166666t" region="region0" style="style0">that doesn't mean Zila and Pipi do!</p>
+<p xml:id="subtitle1310" begin="58148333333t" end="58173750000t" region="region0" style="style0">No!</p>
+<p xml:id="subtitle1311" begin="58379166666t" end="58392083333t" region="region0" style="style0">Zola!</p>
+<p xml:id="subtitle1312" begin="58392916666t" end="58410000000t" region="region0" style="style0">Take this!</p>
+<p xml:id="subtitle1313" begin="58500833333t" end="58512500000t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1314" begin="58527083333t" end="58536250000t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1315" begin="58576666666t" end="58587916666t" region="region0" style="style0">Huh?</p>
+<p xml:id="subtitle1316" begin="58701250000t" end="58741250000t" region="region0" style="style0">He… He got the Super Crate!</p>
+<p xml:id="subtitle1317" begin="58742083333t" end="58753750000t" region="region0" style="style0">Listen, you…</p>
+<p xml:id="subtitle1318" begin="58754583333t" end="58782083333t" region="region0" style="style0">You can do whatever you want to me, YonB.</p>
+<p xml:id="subtitle1319" begin="58782916666t" end="58825000000t" region="region0" style="style0">However, I won't let you do anything<br/>to my family!</p>
+<p xml:id="subtitle1320" begin="58825833333t" end="58852083333t" region="region0" style="style0">Enough talking!</p>
+<p xml:id="subtitle1321" begin="58880416666t" end="58905833333t" region="region0" style="style0">Back at you!</p>
+<p xml:id="subtitle1322" begin="59215000000t" end="59271666666t" region="region0" style="style0">Super Papa Magnification!</p>
+<p xml:id="subtitle1323" begin="59286250000t" end="59296250000t" region="region0" style="style0">Everyone, move!</p>
+<p xml:id="subtitle1324" begin="59297083333t" end="59328750000t" region="region0" style="style0">Super Papa Crash Down!</p>
+<p xml:id="subtitle1325" begin="59329583333t" end="59352083333t" region="region0" style="style0">Hey, wait!</p>
+<p xml:id="subtitle1326" begin="59509583333t" end="59528750000t" region="region0" style="style0">Out of here, quick!</p>
+<p xml:id="subtitle1327" begin="59912083333t" end="59938750000t" region="region0" style="style0">Yay! I'm not a monster anymore!</p>
+<p xml:id="subtitle1328" begin="59939583333t" end="59963750000t" region="region0" style="style0">Come on out, everyone! Come on!</p>
+<p xml:id="subtitle1329" begin="60003333333t" end="60036666666t" region="region0" style="style0">Huh? Yay, we actually did it!</p>
+<p xml:id="subtitle1330" begin="60071250000t" end="60087083333t" region="region0" style="style0">Everyone's been evacuated.</p>
+<p xml:id="subtitle1331" begin="60087916666t" end="60112083333t" region="region0" style="style0">Now we can recapture the Simulation Dome.</p>
+<p xml:id="subtitle1332" begin="60112916666t" end="60152083333t" region="region0" style="style0">Requesting permission<br/>to take you out of here.</p>
+<p xml:id="subtitle1333" begin="60271250000t" end="60299583333t" region="region0" style="style0">Oh man. Not again.</p>
+<p xml:id="subtitle1334" begin="60300416666t" end="60330000000t" region="region0" style="style0">Never mind.<br/>I'll go get the Simultrap first.</p>
+<p xml:id="subtitle1335" begin="60330833333t" end="60339583333t" region="region0" style="style0">-Huh?<br/>-Huh?</p>
+<p xml:id="subtitle1336" begin="60374166666t" end="60390000000t" region="region0" style="style0">-Kachax!<br/>-Kachax!</p>
+<p xml:id="subtitle1337" begin="60390833333t" end="60410833333t" region="region0" style="style0">-Stop right there!<br/>-Huh?</p>
+<p xml:id="subtitle1338" begin="60411666666t" end="60457083333t" region="region0" style="style0">You really think that you've won?</p>
+<p xml:id="subtitle1339" begin="60457916666t" end="60471250000t" region="region0" style="style0">YonB?</p>
+<p xml:id="subtitle1340" begin="60472083333t" end="60485416666t" region="region0" style="style0">You again?</p>
+<p xml:id="subtitle1341" begin="60495416666t" end="60512083333t" region="region0" style="style0">Let me go right now!</p>
+<p xml:id="subtitle1342" begin="60512916666t" end="60531666666t" region="region0" style="style0">I won't let you use me again!</p>
+<p xml:id="subtitle1343" begin="60532500000t" end="60543750000t" region="region0" style="style0">Shut up!</p>
+<p xml:id="subtitle1344" begin="60551250000t" end="60576666666t" region="region0" style="style0">Get back inside the dome!</p>
+<p xml:id="subtitle1345" begin="60603333333t" end="60626666666t" region="region0" style="style0">Pipi! Are you okay, Pipi?</p>
+<p xml:id="subtitle1346" begin="60633750000t" end="60643333333t" region="region0" style="style0">Mama…</p>
+<p xml:id="subtitle1347" begin="60644166666t" end="60658333333t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle1348" begin="60667916666t" end="60691666666t" region="region0" style="style0">Hold on, YonB. Please don't.</p>
+<p xml:id="subtitle1349" begin="60692500000t" end="60712916666t" region="region0" style="style0">I'll go in alone. Just…</p>
+<p xml:id="subtitle1350" begin="60713750000t" end="60737500000t" region="region0" style="style0">Just leave my family out of this.</p>
+<p xml:id="subtitle1351" begin="60738333333t" end="60758333333t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle1352" begin="60759166666t" end="60781666666t" region="region0" style="style0">Don't you worry, Zola.</p>
+<p xml:id="subtitle1353" begin="60782500000t" end="60795416666t" region="region0" style="style0">After this,</p>
+<p xml:id="subtitle1354" begin="60796250000t" end="60823333333t" region="region0" style="style0">you'll forget you even have a family.</p>
+<p xml:id="subtitle1355" begin="60824166666t" end="60836250000t" region="region0" style="style0">Huh? He…</p>
+<p xml:id="subtitle1356" begin="60837083333t" end="60860833333t" region="region0" style="style0">He wants to erase Papa's memories.</p>
+<p xml:id="subtitle1357" begin="60861666666t" end="60894166666t" region="region0" style="style0">Yes. Just like old times, Zila.</p>
+<p xml:id="subtitle1358" begin="60903333333t" end="60929583333t" region="region0" style="style0">You can't do that. You just can't!</p>
+<p xml:id="subtitle1359" begin="60930416666t" end="60950000000t" region="region0" style="style0">Why can't I?</p>
+<p xml:id="subtitle1360" begin="60950833333t" end="60963750000t" region="region0" style="style0">Did you forget again?</p>
+<p xml:id="subtitle1361" begin="60964583333t" end="60986666666t" region="region0" style="style0">The mask Zola is wearing,</p>
+<p xml:id="subtitle1362" begin="60987500000t" end="61005833333t" region="region0" style="style0">I'm the one who invented it!</p>
+<p xml:id="subtitle1363" begin="61015833333t" end="61042916666t" region="region0" style="style0">Erase memory!</p>
+<p xml:id="subtitle1364" begin="61052083333t" end="61061250000t" region="region0" style="style0">-Papa!<br/>-Papa!</p>
+<p xml:id="subtitle1365" begin="61126666666t" end="61140833333t" region="region0" style="style0">Hi, Papa.</p>
+<p xml:id="subtitle1366" begin="61141666666t" end="61160000000t" region="region0" style="style0">Do you know who this is?</p>
+<p xml:id="subtitle1367" begin="61160833333t" end="61180416666t" region="region0" style="style0">You recognize me?</p>
+<p xml:id="subtitle1368" begin="61220833333t" end="61248333333t" region="region0" style="style0">Who doesn't know the face of evil?</p>
+<p xml:id="subtitle1369" begin="61293750000t" end="61322916666t" region="region0" style="style0">What? Why did you take off that mask?</p>
+<p xml:id="subtitle1370" begin="61323750000t" end="61338750000t" region="region0" style="style0">Put it back on!</p>
+<p xml:id="subtitle1371" begin="61345833333t" end="61361666666t" region="region0" style="style0">Put it on!</p>
+<p xml:id="subtitle1372" begin="61479166666t" end="61513750000t" region="region0" style="style0">And now you'll be staying inside<br/>the Simultrap!</p>
+<p xml:id="subtitle1373" begin="61522916666t" end="61569166666t" region="region0" style="style0">Simulation Absorption!</p>
+<p xml:id="subtitle1374" begin="61720833333t" end="61746250000t" region="region0" style="style0">Hey, don't! Don't!</p>
+<p xml:id="subtitle1375" begin="61777916666t" end="61810416666t" region="region0" style="style0">I'll get you, Zola!</p>
+<p xml:id="subtitle1376" begin="61870000000t" end="61893750000t" region="region0" style="style0">Papa!</p>
+<p xml:id="subtitle1377" begin="61908333333t" end="61939166666t" region="region0" style="style0">Pipi!</p>
+<p xml:id="subtitle1378" begin="61950000000t" end="61974166666t" region="region0" style="style0">Mama!</p>
+<p xml:id="subtitle1379" begin="62007500000t" end="62027916666t" region="region0" style="style0">Are you two okay?</p>
+<p xml:id="subtitle1380" begin="62028750000t" end="62043750000t" region="region0" style="style0">We're okay.</p>
+<p xml:id="subtitle1381" begin="62083750000t" end="62120416666t" region="region0" style="style0">Huh? Papa, is that a new white mask?</p>
+<p xml:id="subtitle1382" begin="62131666666t" end="62157083333t" region="region0" style="style0">This isn't just any simple mask, Pipi.</p>
+<p xml:id="subtitle1383" begin="62157916666t" end="62189166666t" region="region0" style="style0">This is actually<br/>my handsome, natural face!</p>
+<p xml:id="subtitle1384" begin="62190000000t" end="62223333333t" region="region0" style="style0">Mesmerizing, aren't I? Huh?</p>
+<p xml:id="subtitle1385" begin="62231250000t" end="62248750000t" region="region0" style="style0">It's weird, Papa.</p>
+<p xml:id="subtitle1386" begin="62257500000t" end="62290000000t" region="region0" style="style0">You know me. I'm always a little weird.</p>
+<p xml:id="subtitle1387" begin="62290833333t" end="62315416666t" region="region0" style="style0">Put the mask back on, will you?</p>
+<p xml:id="subtitle1388" begin="62345000000t" end="62359166666t" region="region0" style="style0">Fine then.</p>
+<p xml:id="subtitle1389" begin="62360000000t" end="62379583333t" region="region0" style="style0">I'm Papa Zola.</p>
+<p xml:id="subtitle1390" begin="62380416666t" end="62395416666t" region="region0" style="style0">Enemy of evil,</p>
+<p xml:id="subtitle1391" begin="62396250000t" end="62423750000t" region="region0" style="style0">defender of justice!</p>
+<p xml:id="subtitle1392" begin="62655416666t" end="62671250000t" region="region0" style="style0">Farewell, Otoi.</p>
+<p xml:id="subtitle1393" begin="62672083333t" end="62696666666t" region="region0" style="style0">You have my thanks for saving my life.</p>
+<p xml:id="subtitle1394" begin="62697500000t" end="62719583333t" region="region0" style="style0">You're welcome, Mr. Alien. Safe travels.</p>
+<p xml:id="subtitle1395" begin="62720416666t" end="62750000000t" region="region0" style="style0">And don't go invading<br/>any more planets, okay?</p>
+<p xml:id="subtitle1396" begin="62750833333t" end="62767916666t" region="region0" style="style0">Of course not!</p>
+<p xml:id="subtitle1397" begin="62768750000t" end="62790416666t" region="region0" style="style0">I'm an alien who's changed his ways.</p>
+<p xml:id="subtitle1398" begin="62796666666t" end="62821666666t" region="region0" style="style0">Also, I won't be needing<br/>this thing anymore.</p>
+<p xml:id="subtitle1399" begin="62836250000t" end="62853750000t" region="region0" style="style0">What is it, Mr. Alien?</p>
+<p xml:id="subtitle1400" begin="62854583333t" end="62870833333t" region="region0" style="style0">You'll know soon enough.</p>
+<p xml:id="subtitle1401" begin="62871666666t" end="62895416666t" region="region0" style="style0">Be sure to take good care of it, Otoi.</p>
+<p xml:id="subtitle1402" begin="63026250000t" end="63047083333t" region="region1" style="style0"><span style="style1">Hi! Does your child not like reading?</span></p>
+<p xml:id="subtitle1403" begin="63047916666t" end="63066666666t" region="region1" style="style0"><span style="style1">And are they always on their phones?</span></p>
+<p xml:id="subtitle1404" begin="63067500000t" end="63094583333t" region="region1" style="style0"><span style="style1">It's okay.</span><br/><span style="style1">Get </span>The Adventures of Papa Pipi<span style="style1">!</span></p>
+<p xml:id="subtitle1405" begin="63095416666t" end="63125833333t" region="region1" style="style0"><span style="style1">Our newest edition, </span>Alien Invasion,<br/><span style="style1">in stores now!</span></p>
+<p xml:id="subtitle1406" begin="63126666666t" end="63146250000t" region="region1" style="style0"><span style="style1">Guaranteed to entertain kids</span></p>
+<p xml:id="subtitle1407" begin="63147083333t" end="63167083333t" region="region1" style="style0"><span style="style1">and parents as well!</span></p>
+<p xml:id="subtitle1408" begin="63196666666t" end="63227083333t" region="region1" style="style0"><span style="style1">THE ADVENTURES OF PAPA PIPI</span></p>
+<p xml:id="subtitle1409" begin="63242916666t" end="63254583333t" region="region0" style="style0">-Wow!<br/>-Wow!</p>
+<p xml:id="subtitle1410" begin="63255416666t" end="63273333333t" region="region0" style="style0">-So many sales!<br/>-So many sales!</p>
+<p xml:id="subtitle1411" begin="63274166666t" end="63312083333t" region="region0" style="style0">I'm thankful for our family.</p>
+<p xml:id="subtitle1412" begin="63312916666t" end="63325833333t" region="region0" style="style0">It's all because of you.</p>
+<p xml:id="subtitle1413" begin="63326666666t" end="63356666666t" region="region0" style="style0">I love you so much, Papa.</p>
+<p xml:id="subtitle1414" begin="65589583333t" end="65606250000t" region="region0" style="style0">Who are you?</p>
+<p xml:id="subtitle1415" begin="65614166666t" end="65630833333t" region="region0" style="style0">What is it you want?</p>
+<p xml:id="subtitle1416" begin="65647083333t" end="65676250000t" region="region0" style="style0">So you're a friend<br/>of truth and justice, right?</p>
+<p xml:id="subtitle1417" begin="65677083333t" end="65693333333t" region="region0" style="style0">Please tell him that</p>
+<p xml:id="subtitle1418" begin="65694166666t" end="65719166666t" region="region0" style="style0">Deceit sends his regards!</p>
+</div>
+</body>
+</tt>
